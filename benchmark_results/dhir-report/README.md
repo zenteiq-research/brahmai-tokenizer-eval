@@ -1,9 +1,38 @@
 # Dhir technical report: tokenizer benchmark results
 
-Result files behind the tokenizer comparison in the Dhir 2B / 5B technical report (Section 3 and
-Appendix A: token counts, ratios, Table A.50 and Figure A.9). They were produced by version 1.0.0 of
-BrahmAI Tokenizer Eval with `bte reproduce` on the manifest in this folder: 25 tokenizers, 184 pinned
-corpora, reference tokenizer Dhir-131k.
+Result files behind the tokenizer comparison in the Dhir technical report,
+[*Dhīr: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs*](https://arxiv.org/abs/2612.09052)
+(arXiv:2612.09052): every token count, ratio and probe in Section 3 and Appendix A, including
+Table A.50 (tokens per 1,000 bytes on identical text for all 19 compared tokenizers) and Figure A.9
+(tokens per 1,000 bytes for each of the 22 scheduled Indian languages on IN22-Gen). They were produced
+by version 1.0.0 of BrahmAI Tokenizer Eval with `bte reproduce` on the manifest in this folder: 25
+tokenizers, 184 pinned corpora, reference tokenizer Dhir-131k.
+
+## Headline results
+
+Pooled token ratio against Dhir-131k on identical text: total tokens of the tokenizer divided by total
+tokens of Dhir-131k. Above 1.00 the tokenizer needs more tokens than Dhir-131k; below 1.00, fewer.
+A selection of tokenizers and corpus groups; all 25 tokenizers and 12 groups, with 95% bootstrap
+intervals and geometric means, are in [`tables/groups_vs_Dhir-131k.md`](tables/groups_vs_Dhir-131k.md).
+
+| Tokenizer | English | Sci. prose | LaTeX source | MATH | Code | Indic-12 | Foreign |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Llama-3.2 | 1.14 | 1.12 | 1.37 | 1.30 | 0.88 | 4.17 | 1.03 |
+| Gemma-4 | 1.14 | 1.11 | 1.37 | 1.35 | 1.07 | 1.21 | 0.88 |
+| Qwen3.5 | 1.16 | 1.14 | 1.43 | 1.38 | 0.97 | 1.84 | 0.85 |
+| o200k | 1.13 | 1.10 | 1.37 | 1.31 | 0.88 | 1.40 | 0.95 |
+| Mistral-Nemo | 1.17 | 1.13 | 1.31 | 1.31 | 0.96 | 2.13 | 0.98 |
+| Sarvam-30B | 1.14 | 1.11 | 1.37 | 1.35 | 1.07 | 0.98 | 1.74 |
+| Sarvam-1 | 1.34 | 1.33 | 1.72 | 1.56 | 1.31 | 1.38 | 3.52 |
+| Param-2-17B-A2.4B | 1.39 | 1.31 | 1.45 | 1.39 | 1.04 | 1.04 | 1.55 |
+| Evon-v3.3 | 1.17 | 1.13 | 1.31 | 1.31 | 0.96 | 1.75 | 0.98 |
+| BrahmicTok-131K | 1.14 | 1.12 | 1.38 | 1.33 | 0.90 | 1.58 | 2.52 |
+
+Groups (members in `manifest.toml`, `[groups]`): English = FLORES-200 and IN22-Gen English;
+Sci. prose = PubMed and arXiv abstracts; LaTeX source = arXiv source files; MATH = MATH test set;
+Code = Python, C++, C, Java, JavaScript, Rust, Go, COBOL and Fortran; Indic-12 = IN22-Gen Bengali,
+Gujarati, Hindi, Kannada, Malayalam, Marathi, Nepali, Odia, Punjabi, Tamil, Telugu and Urdu;
+Foreign = FLORES-200 German, French, Russian, Chinese, Japanese and Korean.
 
 ## Reproduce
 
@@ -73,3 +102,21 @@ Exact repository names and revisions are in `manifest.toml`.
   original run on an Intel Xeon Platinum 8581C and are the ones to cite.
 * Ratios are pooled (total tokens over total tokens) unless a column says geometric mean; see
   "Reading results" in the top-level README.
+
+## Citation
+
+```bibtex
+@misc{dhir2026,
+  title         = {Dh{\=\i}r: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs},
+  author        = {Ganesan, Sashikumaar and M, Paranidharan and Choudhary, Pinakin and
+                   Sumathi Rajendran, Sushmetha and Raja Karthik, Palakurthi and Tripathi, Shrey and
+                   Mohd, Ayaan and Sharma, Vidit and Sharma, Shubhanshu and Singh, Vishal},
+  year          = {2026},
+  eprint        = {2612.09052},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.09052}
+}
+```
+
+For the toolkit itself, see "Licence and citation" in the top-level README.
