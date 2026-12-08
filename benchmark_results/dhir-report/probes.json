@@ -1,0 +1,6076 @@
+{
+ "Dhir-131k": {
+  "vocab_size": 131072,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "ByteLevel",
+    "add_prefix_space": false,
+    "trim_offsets": false,
+    "use_regex": false
+   }
+  },
+  "missing_byte_symbols": [
+   "0x0D",
+   "0xC0",
+   "0xC1",
+   "0xD5",
+   "0xD6",
+   "0xD7",
+   "0xDC",
+   "0xDE",
+   "0xDF",
+   "0xEE",
+   "0xF1",
+   "0xF2",
+   "0xF3",
+   "0xF4",
+   "0xF5",
+   "0xF6",
+   "0xF7",
+   "0xF8",
+   "0xF9",
+   "0xFA",
+   "0xFB",
+   "0xFC",
+   "0xFD",
+   "0xFE",
+   "0xFF"
+  ],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 135840,
+   "lost_by_utf8_lead_byte": {
+    "0xD5": 62,
+    "0xD6": 61,
+    "0xD7": 41,
+    "0xDC": 63,
+    "0xDE": 50,
+    "0xDF": 62,
+    "0xEE": 4096,
+    "0xF3": 65871,
+    "0xF4": 65534
+   },
+   "lost_by_script": {
+    "Common/other": 135501,
+    "Hebrew": 88,
+    "Armenian": 76,
+    "Syriac": 63,
+    "Nko": 62,
+    "Thaana": 50
+   },
+   "lost_by_category": {
+    "Co": 135164,
+    "Mn": 329,
+    "Lo": 134,
+    "Cf": 98,
+    "Ll": 41,
+    "Po": 29,
+    "Lu": 23,
+    "Nd": 10,
+    "Lm": 4,
+    "So": 3,
+    "Sc": 3,
+    "Pd": 2
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": false,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+0540 ARMENIAN CAPITAL LETTER HO",
+    "U+F10BC ?",
+    "U+F341C ?",
+    "U+F577C ?",
+    "U+F7ADC ?",
+    "U+F9E3C ?",
+    "U+FC19C ?",
+    "U+FE4FC ?",
+    "U+10085E ?",
+    "U+102BBE ?",
+    "U+104F1E ?",
+    "U+10727E ?",
+    "U+1095DE ?",
+    "U+10B93E ?",
+    "U+10DC9E ?"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 128641,
+   "not_self_encoding": 11692,
+   "share": 0.09088859694809587,
+   "examples": [
+    "\t",
+    "==============",
+    "{ \t\t",
+    "-c",
+    " M_{",
+    "_+(",
+    "_{jk",
+    " = json",
+    "B}_{",
+    "y-",
+    "}\\\\ &=",
+    "_1)=",
+    "!=0",
+    "}}{\\mathrm{",
+    " = false;  ",
+    ",\\Phi",
+    " $ \\rho $",
+    " = item",
+    " template <",
+    "_{j}-"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 2.2926,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "1": 294,
+     "2": 6486,
+     "3": 3220
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.498978102189781,
+    "scientific": 0.6511082138200782,
+    "thousands_separator": 0.527599486521181,
+    "years_1900_2030": 0.2729007633587786,
+    "digits_Devanagari": 0.952902963865205,
+    "digits_Bengali": 0.9529844644317252,
+    "digits_Gujarati": 1.0143325143325144,
+    "digits_Gurmukhi": 1.9220089832584728,
+    "digits_Oriya": 0.9186991869918699,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.0,
+    "digits_Kannada": 1.6015561015561015,
+    "digits_Malayalam": 2.0
+   },
+   "running_text": {
+    "digit_tokens": 39955,
+    "share_fused_with_non_digit": 0.09823551495432362,
+    "numbers": 36369,
+    "share_context_dependent": 0.04239874618493772
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 0.999975994430708,
+    "nfc_over_original": 0.999975994430708,
+    "no_zw_over_original": 0.9996399164606189,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0565123307759716,
+    "nfc_over_original": 0.9999284654040811,
+    "no_zw_over_original": 0.9312552533218877,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.9128088773642465,
+    "nfc_over_original": 0.873970408785845,
+    "no_zw_over_original": 0.9979408175716901,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 0.9593562465902892,
+    "nfc_over_original": 0.9076526310568864,
+    "no_zw_over_original": 0.9994296483658186,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 129992,
+   "special_entries": 1080,
+   "by_script": {
+    "Latin": 68431,
+    "digits/symbols": 8267,
+    "Devanagari": 7745,
+    "Han": 4733,
+    "Telugu": 4486,
+    "Malayalam": 4004,
+    "Kannada": 3982,
+    "Bengali": 3818,
+    "Gujarati": 3802,
+    "Tamil": 3615,
+    "Oriya": 3492,
+    "Arabic": 2657,
+    "Cyrillic": 2412,
+    "Hangul": 2324,
+    "Gurmukhi": 2189,
+    "partial-UTF-8": 1351,
+    "Kana": 1343,
+    "Sinhala": 758,
+    "Myanmar": 308,
+    "whitespace": 127,
+    "Common/other": 79,
+    "Greek": 69
+   },
+   "indic_share": 0.28565604037171516,
+   "cross_word_entries": 16824,
+   "cross_word_by_script": {
+    "Latin": 12882,
+    "digits/symbols": 1933,
+    "Devanagari": 587,
+    "Oriya": 228,
+    "Gujarati": 185,
+    "Arabic": 164,
+    "Gurmukhi": 149,
+    "Bengali": 130,
+    "Hangul": 114,
+    "Telugu": 111,
+    "Kannada": 99,
+    "Malayalam": 84,
+    "Tamil": 78,
+    "Cyrillic": 44,
+    "Han": 13,
+    "Kana": 11,
+    "partial-UTF-8": 6,
+    "Sinhala": 6
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 1080,
+   "collide": 1080,
+   "share": 1.0,
+   "examples": [
+    "<pad>",
+    "<eos>",
+    "<bos>",
+    "<unk>",
+    "<mask>",
+    "[multimodal]",
+    "[@BOS@]",
+    "<|image_soft_token|>",
+    "<|system|>",
+    "<|user|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 40633,
+    "inside_character": 142,
+    "share": 0.0034946964290109026
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 54893,
+    "inside_character": 642,
+    "share": 0.011695480298034357
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 51424,
+    "inside_character": 2909,
+    "share": 0.05656891723708774
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 39314,
+    "inside_character": 1588,
+    "share": 0.04039273541232131
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 29089,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 48353,
+    "inside_character": 132,
+    "share": 0.002729923686224226
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 5662344.092829999,
+   "items_bytes_per_second_min": 5271505.463948307,
+   "items_bytes_per_second_max": 5673153.294530493,
+   "relative_to_reference": 1.0,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00015,
+    "10KB": 0.00167,
+    "100KB": 0.01658
+   }
+  }
+ },
+ "OLMo-2": {
+  "vocab_size": 100278,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|\\p{N}{1,3}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Removed",
+      "invert": true
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 99497,
+   "not_self_encoding": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 2.9,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "2": 1000,
+     "3": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.583941605839416,
+    "scientific": 0.9126466753585397,
+    "thousands_separator": 0.5501558774986246,
+    "years_1900_2030": 0.75,
+    "digits_Devanagari": 2.203004466098254,
+    "digits_Bengali": 2.204415372035977,
+    "digits_Gujarati": 2.2047502047502046,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 2.2047502047502046,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 39877,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0000254271765663,
+    "nfc_over_original": 1.0000190703824248,
+    "no_zw_over_original": 0.9999110048820179,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0153348636919624,
+    "nfc_over_original": 0.9999530838960473,
+    "no_zw_over_original": 0.9786096077478594,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0236304121570974,
+    "nfc_over_original": 1.0231288995303038,
+    "no_zw_over_original": 0.9995092725909868,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.014902363823227,
+    "nfc_over_original": 1.014350424422367,
+    "no_zw_over_original": 0.9998604291170239,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 100270,
+   "special_entries": 8,
+   "by_script": {
+    "Latin": 89839,
+    "digits/symbols": 6982,
+    "Han": 839,
+    "partial-UTF-8": 773,
+    "Cyrillic": 729,
+    "whitespace": 441,
+    "Hangul": 281,
+    "Kana": 152,
+    "Arabic": 97,
+    "Thai": 46,
+    "Greek": 44,
+    "Hebrew": 20,
+    "Devanagari": 15,
+    "Common/other": 10,
+    "Bengali": 2
+   },
+   "indic_share": 0.00016954223596290016,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 8,
+   "collide": 8,
+   "share": 1.0,
+   "examples": [
+    "<|endoftext|>",
+    "<|fim_prefix|>",
+    "<|fim_middle|>",
+    "<|fim_suffix|>",
+    "<|im_start|>",
+    "<|im_end|>",
+    "<|endofprompt|>",
+    "<|pad|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 156288,
+    "inside_character": 48846,
+    "share": 0.3125383906633907
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 297381,
+    "inside_character": 151364,
+    "share": 0.5089901506821216
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 184415,
+    "inside_character": 79209,
+    "share": 0.42951495268823037
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 156614,
+    "inside_character": 66984,
+    "share": 0.4277012272210658
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 33094,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 251768,
+    "inside_character": 112566,
+    "share": 0.4471020939912936
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 4044234.592221036,
+   "items_bytes_per_second_min": 3831966.7044498455,
+   "items_bytes_per_second_max": 4092897.109112877,
+   "relative_to_reference": 0.715484967975837,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00026,
+    "10KB": 0.00295,
+    "100KB": 0.02802
+   }
+  }
+ },
+ "SmolLM2": {
+  "vocab_size": 49152,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Digits",
+      "individual_digits": true
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": true
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [
+   "0x04",
+   "0x06",
+   "0x13",
+   "0x14",
+   "0x16",
+   "0x1D",
+   "0xC0",
+   "0xC1",
+   "0xF1",
+   "0xF2",
+   "0xF5",
+   "0xF6",
+   "0xF7",
+   "0xF8",
+   "0xF9",
+   "0xFA",
+   "0xFB",
+   "0xFC",
+   "0xFD",
+   "0xFE",
+   "0xFF"
+  ],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 48822,
+   "not_self_encoding": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 2.203004466098254,
+    "digits_Bengali": 2.204415372035977,
+    "digits_Gujarati": 3.2047502047502046,
+    "digits_Gurmukhi": 3.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 3.2043318348998775,
+    "digits_Kannada": 3.2047502047502046,
+    "digits_Malayalam": 3.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0000172235618325,
+    "nfc_over_original": 1.000011482374555,
+    "no_zw_over_original": 0.9999425881272247,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0117149490104738,
+    "nfc_over_original": 0.9999642447599418,
+    "no_zw_over_original": 0.9862086931204365,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0298342061232915,
+    "nfc_over_original": 1.018339453727646,
+    "no_zw_over_original": 0.9996885479817185,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0244821411183973,
+    "nfc_over_original": 1.011421894645934,
+    "no_zw_over_original": 0.9999280310567158,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 49135,
+   "special_entries": 17,
+   "by_script": {
+    "Latin": 47224,
+    "digits/symbols": 1143,
+    "partial-UTF-8": 313,
+    "whitespace": 166,
+    "Han": 80,
+    "Cyrillic": 77,
+    "Greek": 60,
+    "Arabic": 27,
+    "Hebrew": 14,
+    "Devanagari": 11,
+    "Common/other": 9,
+    "Kana": 8,
+    "Thai": 2,
+    "Hangul": 1
+   },
+   "indic_share": 0.00022387300295105322,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 17,
+   "collide": 17,
+   "share": 1.0,
+   "examples": [
+    "<|endoftext|>",
+    "<|im_start|>",
+    "<|im_end|>",
+    "<repo_name>",
+    "<reponame>",
+    "<file_sep>",
+    "<filename>",
+    "<gh_stars>",
+    "<issue_start>",
+    "<issue_comment>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 173156,
+    "inside_character": 42707,
+    "share": 0.2466388689967428
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 390527,
+    "inside_character": 208875,
+    "share": 0.5348541842177366
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 275102,
+    "inside_character": 126399,
+    "share": 0.4594623085255651
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 235201,
+    "inside_character": 107807,
+    "share": 0.4583611464236972
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 34140,
+    "inside_character": 1,
+    "share": 2.9291154071470417e-05
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 322113,
+    "inside_character": 135719,
+    "share": 0.42133971618655564
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 3688118.5529390783,
+   "items_bytes_per_second_min": 3601520.9177976856,
+   "items_bytes_per_second_max": 3732828.725480409,
+   "relative_to_reference": 0.6536798012539405,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00031,
+    "10KB": 0.00382,
+    "100KB": 0.03487
+   }
+  }
+ },
+ "LFM2.5": {
+  "vocab_size": 125017,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|\\p{N}{1,3}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 123341,
+   "not_self_encoding": 45,
+   "share": 0.0003648421854857671,
+   "examples": [
+    " n't",
+    " long-term",
+    " African-American",
+    " and/or",
+    " full-time",
+    " self-esteem",
+    " well-known",
+    " two-thirds",
+    " one-third",
+    " dynamic_cast",
+    " const_cast",
+    " md5",
+    " set_",
+    " add_",
+    " read_",
+    " has_",
+    " generate_",
+    " encode_",
+    " uint16",
+    " uint64"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 2.9,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "2": 1000,
+     "3": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.583941605839416,
+    "scientific": 0.9126466753585397,
+    "thousands_separator": 0.5501558774986246,
+    "years_1900_2030": 0.75,
+    "digits_Devanagari": 1.1952902963865204,
+    "digits_Bengali": 1.6034341782502044,
+    "digits_Gujarati": 2.022113022113022,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 1.991869918699187,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 2.2047502047502046,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 39877,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 0.9999881349295808,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9998813492958081,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0288339222614842,
+    "nfc_over_original": 0.9999293286219081,
+    "no_zw_over_original": 0.964452296819788,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.9972834352482143,
+    "nfc_over_original": 0.973505627169843,
+    "no_zw_over_original": 0.9991294406393891,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0091548936604273,
+    "nfc_over_original": 0.980555413882797,
+    "no_zw_over_original": 0.9997449890345285,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 124897,
+   "special_entries": 120,
+   "by_script": {
+    "Latin": 86493,
+    "Arabic": 8200,
+    "Cyrillic": 6168,
+    "Han": 5642,
+    "digits/symbols": 5445,
+    "Hangul": 2816,
+    "Thai": 2197,
+    "Kana": 2052,
+    "partial-UTF-8": 1556,
+    "Devanagari": 889,
+    "Common/other": 461,
+    "Greek": 415,
+    "Gujarati": 304,
+    "Hebrew": 292,
+    "whitespace": 254,
+    "Malayalam": 233,
+    "Bengali": 226,
+    "Tamil": 210,
+    "Armenian": 207,
+    "Telugu": 203,
+    "Kannada": 185,
+    "Myanmar": 128,
+    "Sinhala": 125,
+    "Oriya": 106,
+    "Gurmukhi": 90
+   },
+   "indic_share": 0.019584137329159226,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 120,
+   "collide": 120,
+   "share": 1.0,
+   "examples": [
+    "<|pad|>",
+    "<|startoftext|>",
+    "<|endoftext|>",
+    "<|fim_pre|>",
+    "<|fim_mid|>",
+    "<|fim_suf|>",
+    "<|im_start|>",
+    "<|im_end|>",
+    "<|tool_list_start|>",
+    "<|tool_list_end|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 83257,
+    "inside_character": 135,
+    "share": 0.0016214852805169536
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 112176,
+    "inside_character": 2642,
+    "share": 0.023552274996434176
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 94317,
+    "inside_character": 4731,
+    "share": 0.05016062851871879
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 77416,
+    "inside_character": 2779,
+    "share": 0.03589697220212876
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 33640,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 107789,
+    "inside_character": 2113,
+    "share": 0.01960311349024483
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 4957349.199558765,
+   "items_bytes_per_second_min": 4701751.192165922,
+   "items_bytes_per_second_max": 4983760.057716513,
+   "relative_to_reference": 0.877250583434362,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00025,
+    "10KB": 0.00255,
+    "100KB": 0.02491
+   }
+  }
+ },
+ "Llama-3.2": {
+  "vocab_size": 128256,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|\\p{N}{1,3}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 126648,
+   "not_self_encoding": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 2.9,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "2": 1000,
+     "3": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.583941605839416,
+    "scientific": 0.9126466753585397,
+    "thousands_separator": 0.5501558774986246,
+    "years_1900_2030": 0.75,
+    "digits_Devanagari": 1.1892001624035728,
+    "digits_Bengali": 2.204415372035977,
+    "digits_Gujarati": 2.2047502047502046,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 2.2047502047502046,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 39877,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0000119700270522,
+    "no_zw_over_original": 0.9999401498647387,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0154611309330739,
+    "nfc_over_original": 0.9999526975889286,
+    "no_zw_over_original": 0.9866607200778462,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.023761495748742,
+    "nfc_over_original": 1.0232572011105328,
+    "no_zw_over_original": 0.9995390855457227,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.01500770199357,
+    "nfc_over_original": 1.014458016145424,
+    "no_zw_over_original": 0.9999041245613699,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 128000,
+   "special_entries": 256,
+   "by_script": {
+    "Latin": 97006,
+    "digits/symbols": 7598,
+    "Cyrillic": 6508,
+    "Han": 4350,
+    "Arabic": 3702,
+    "Hangul": 2259,
+    "Greek": 1390,
+    "partial-UTF-8": 1352,
+    "Thai": 1343,
+    "Kana": 978,
+    "Devanagari": 905,
+    "whitespace": 530,
+    "Common/other": 56,
+    "Hebrew": 20,
+    "Bengali": 2,
+    "Armenian": 1
+   },
+   "indic_share": 0.0070859375,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 256,
+   "collide": 256,
+   "share": 1.0,
+   "examples": [
+    "<|begin_of_text|>",
+    "<|end_of_text|>",
+    "<|reserved_special_token_0|>",
+    "<|reserved_special_token_1|>",
+    "<|finetune_right_pad_id|>",
+    "<|reserved_special_token_2|>",
+    "<|start_header_id|>",
+    "<|end_header_id|>",
+    "<|eom_id|>",
+    "<|eot_id|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 82518,
+    "inside_character": 112,
+    "share": 0.0013572796238396471
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 294944,
+    "inside_character": 148927,
+    "share": 0.5049331398502767
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 183392,
+    "inside_character": 78190,
+    "share": 0.42635447565869833
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 155441,
+    "inside_character": 65825,
+    "share": 0.42347257158664703
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 33073,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 251768,
+    "inside_character": 112566,
+    "share": 0.4471020939912936
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 4752162.011561245,
+   "items_bytes_per_second_min": 4523018.223770945,
+   "items_bytes_per_second_max": 4768421.490200944,
+   "relative_to_reference": 0.8397673275731915,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00026,
+    "10KB": 0.00276,
+    "100KB": 0.02698
+   }
+  }
+ },
+ "Sarvam-1": {
+  "vocab_size": 68096,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": true,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Metaspace",
+    "replacement": "▁",
+    "prepend_scheme": "first",
+    "split": false
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 1,
+   "lost_by_utf8_lead_byte": {
+    "0xE2": 1
+   },
+   "lost_by_script": {
+    "Common/other": 1
+   },
+   "lost_by_category": {
+    "So": 1
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+2581 LOWER ONE EIGHTH BLOCK"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 67965,
+   "not_self_encoding": 22410,
+   "share": 0.329728536746855,
+   "examples": [
+    "\u0000",
+    "રો",
+    "पुर",
+    "ାରା",
+    "మ్స్",
+    "મેન",
+    "સ્યા",
+    "वो",
+    "ಜರ್",
+    "ಭ್ಯ",
+    "తె",
+    "emia",
+    "ையோ",
+    "sv",
+    "ર્ટર",
+    "scan",
+    "ੁਰਾ",
+    "Link",
+    "मास्टर",
+    "thening"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 0.7990255785627284,
+    "digits_Bengali": 0.8266557645134914,
+    "digits_Gujarati": 3.2047502047502046,
+    "digits_Gurmukhi": 3.2041649652919557,
+    "digits_Oriya": 1.6764227642276424,
+    "digits_Tamil": 3.2046663937781417,
+    "digits_Telugu": 3.2043318348998775,
+    "digits_Kannada": 0.8783783783783784,
+    "digits_Malayalam": 3.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71063,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.00030245538783029504
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 0.9999326221224032,
+    "nfc_over_original": 0.9999326221224032,
+    "no_zw_over_original": 0.9998203256597418,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0617854115856296,
+    "nfc_over_original": 0.9998789199660976,
+    "no_zw_over_original": 1.0039437496756785,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.8672475065917689,
+    "nfc_over_original": 0.8262256868814246,
+    "no_zw_over_original": 0.9974588253276778,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 0.9256261946726907,
+    "nfc_over_original": 0.8725765211131247,
+    "no_zw_over_original": 0.9990070252960306,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 68093,
+   "special_entries": 3,
+   "by_script": {
+    "Latin": 17744,
+    "Devanagari": 11911,
+    "Telugu": 5899,
+    "Kannada": 5589,
+    "Gujarati": 5259,
+    "Bengali": 5113,
+    "Tamil": 5088,
+    "Gurmukhi": 4725,
+    "Malayalam": 3573,
+    "Oriya": 1909,
+    "digits/symbols": 1130,
+    "partial-UTF-8": 128,
+    "whitespace": 25
+   },
+   "indic_share": 0.720573333529144,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 3,
+   "collide": 3,
+   "share": 1.0,
+   "examples": [
+    "<unk>",
+    "<s>",
+    "</s>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 43501,
+    "inside_character": 10244,
+    "share": 0.23548883933702675
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 56789,
+    "inside_character": 36258,
+    "share": 0.6384687175333251
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 51314,
+    "inside_character": 25335,
+    "share": 0.49372490938145536
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 39271,
+    "inside_character": 17305,
+    "share": 0.4406559547757887
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 39483,
+    "inside_character": 973,
+    "share": 0.024643517463212014
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 47906,
+    "inside_character": 24454,
+    "share": 0.510457980211247
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 7441795.060974664,
+   "items_bytes_per_second_min": 7279550.941398229,
+   "items_bytes_per_second_max": 7471870.133996917,
+   "relative_to_reference": 1.3135685594913162,
+   "passes_per_timing": 3,
+   "single_string_seconds": {
+    "1KB": 0.0001,
+    "10KB": 0.00116,
+    "100KB": 0.01189
+   }
+  }
+ },
+ "Sarvam-M": {
+  "vocab_size": 131072,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]*[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]+|[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]+[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]*|\\p{N}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n/]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 128637,
+   "not_self_encoding": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 1.2030044660982542,
+    "digits_Bengali": 1.2044153720359771,
+    "digits_Gujarati": 2.097870597870598,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 1.2047502047502048,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9997899499111327,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.019092468489969,
+    "nfc_over_original": 0.9999573828828349,
+    "no_zw_over_original": 0.9622838513088782,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.9470559406287195,
+    "nfc_over_original": 0.925421830147728,
+    "no_zw_over_original": 0.9989778057830988,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 0.9745835449911542,
+    "nfc_over_original": 0.9475030215978559,
+    "no_zw_over_original": 0.9996671863231096,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 130072,
+   "special_entries": 1000,
+   "by_script": {
+    "Latin": 88285,
+    "Arabic": 9365,
+    "Cyrillic": 7685,
+    "Hangul": 4439,
+    "digits/symbols": 4077,
+    "Han": 3617,
+    "Greek": 1505,
+    "Devanagari": 1502,
+    "Kana": 1440,
+    "partial-UTF-8": 1435,
+    "Armenian": 1089,
+    "Hebrew": 957,
+    "Telugu": 885,
+    "Bengali": 792,
+    "Common/other": 547,
+    "Thai": 544,
+    "Kannada": 532,
+    "Tamil": 514,
+    "Malayalam": 360,
+    "Gujarati": 166,
+    "whitespace": 129,
+    "Gurmukhi": 127,
+    "Myanmar": 80
+   },
+   "indic_share": 0.03750230641490867,
+   "cross_word_entries": 67,
+   "cross_word_by_script": {
+    "digits/symbols": 67
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 1000,
+   "collide": 1000,
+   "share": 1.0,
+   "examples": [
+    "<unk>",
+    "<s>",
+    "</s>",
+    "[INST]",
+    "[/INST]",
+    "[AVAILABLE_TOOLS]",
+    "[/AVAILABLE_TOOLS]",
+    "[TOOL_RESULTS]",
+    "[/TOOL_RESULTS]",
+    "[TOOL_CALLS]"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 60866,
+    "inside_character": 244,
+    "share": 0.00400880623007919
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 92835,
+    "inside_character": 3854,
+    "share": 0.0415145149997307
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 70391,
+    "inside_character": 3487,
+    "share": 0.04953758292963589
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 56077,
+    "inside_character": 2192,
+    "share": 0.039089109617133584
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 34149,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 76782,
+    "inside_character": 1545,
+    "share": 0.02012190357114949
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 5907819.78943188,
+   "items_bytes_per_second_min": 5504141.261907411,
+   "items_bytes_per_second_max": 5917516.454073789,
+   "relative_to_reference": 1.043073604194494,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00016,
+    "10KB": 0.00162,
+    "100KB": 0.01651
+   }
+  }
+ },
+ "Gemma-3": {
+  "vocab_size": 262145,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": true,
+   "normalizer": {
+    "type": "Replace",
+    "pattern": {
+     "String": " "
+    },
+    "content": "▁"
+   },
+   "pre_tokenizer": {
+    "type": "Split",
+    "pattern": {
+     "String": " "
+    },
+    "behavior": "MergedWithPrevious",
+    "invert": false
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 1,
+   "lost_by_utf8_lead_byte": {
+    "0xE2": 1
+   },
+   "lost_by_script": {
+    "Common/other": 1
+   },
+   "lost_by_category": {
+    "So": 1
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+2581 LOWER ONE EIGHTH BLOCK"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 262010,
+   "not_self_encoding": 114,
+   "share": 0.00043509789702683103,
+   "examples": [
+    "\u0001",
+    "\t",
+    "\u0017",
+    "!",
+    "&",
+    "+",
+    "0",
+    "5",
+    ":",
+    "?",
+    "D",
+    "I",
+    "N",
+    "S",
+    "X",
+    "]",
+    "b",
+    "g",
+    "l",
+    "q"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 0.9419407226958993,
+    "digits_Bengali": 0.6995094031071136,
+    "digits_Gujarati": 1.1404586404586405,
+    "digits_Gurmukhi": 1.615761535320539,
+    "digits_Oriya": 1.2032520325203253,
+    "digits_Tamil": 2.643061809250921,
+    "digits_Telugu": 3.003269309358398,
+    "digits_Kannada": 1.2047502047502048,
+    "digits_Malayalam": 1.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.999817609776116,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0340499295785548,
+    "nfc_over_original": 0.9999071365556949,
+    "no_zw_over_original": 1.0193465508969062,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0516692964660506,
+    "nfc_over_original": 1.002354296591279,
+    "no_zw_over_original": 0.9992235830390462,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0581069557802412,
+    "nfc_over_original": 1.0018577171397247,
+    "no_zw_over_original": 0.9996954562066025,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 262138,
+   "special_entries": 7,
+   "by_script": {
+    "Latin": 158883,
+    "Han": 20089,
+    "Devanagari": 13638,
+    "Cyrillic": 13397,
+    "Bengali": 9786,
+    "digits/symbols": 8894,
+    "Arabic": 8321,
+    "Hangul": 4678,
+    "Kana": 4074,
+    "Common/other": 3953,
+    "Tamil": 3834,
+    "Thai": 2142,
+    "Malayalam": 1926,
+    "Telugu": 1764,
+    "Greek": 1496,
+    "Gujarati": 1316,
+    "Kannada": 1238,
+    "Hebrew": 801,
+    "Sinhala": 524,
+    "Myanmar": 427,
+    "Armenian": 245,
+    "Gurmukhi": 237,
+    "partial-UTF-8": 128,
+    "Oriya": 100,
+    "Thaana": 93,
+    "whitespace": 74,
+    "Syriac": 38,
+    "Ol_Chiki": 31,
+    "Meetei_Mayek": 10,
+    "Nko": 1
+   },
+   "indic_share": 0.12924490154041002,
+   "cross_word_entries": 1,
+   "cross_word_by_script": {
+    "digits/symbols": 1
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 7,
+   "collide": 7,
+   "share": 1.0,
+   "examples": [
+    "<pad>",
+    "<eos>",
+    "<bos>",
+    "<unk>",
+    "<start_of_turn>",
+    "<end_of_turn>",
+    "<image_soft_token>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 42838,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 63587,
+    "inside_character": 8,
+    "share": 0.00012581187978674886
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 38903,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 31824,
+    "inside_character": 642,
+    "share": 0.02017345399698341
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 32872,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 51234,
+    "inside_character": 0,
+    "share": 0.0
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 6687401.954471985,
+   "items_bytes_per_second_min": 6420443.661280484,
+   "items_bytes_per_second_max": 6697765.467486957,
+   "relative_to_reference": 1.1795922433840156,
+   "passes_per_timing": 3,
+   "single_string_seconds": {
+    "1KB": 0.00012,
+    "10KB": 0.00181,
+    "100KB": 0.01369
+   }
+  }
+ },
+ "Qwen3": {
+  "vocab_size": 151669,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": {
+    "type": "NFC"
+   },
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|\\p{N}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": false,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 1136,
+   "lost_by_utf8_lead_byte": {
+    "0xCC": 16,
+    "0xCD": 6,
+    "0xCE": 1,
+    "0xE0": 36,
+    "0xE1": 20,
+    "0xE2": 8,
+    "0xEF": 494,
+    "0xF0": 555
+   },
+   "lost_by_script": {
+    "Han": 1002,
+    "Common/other": 58,
+    "Hebrew": 34,
+    "Greek": 21,
+    "Devanagari": 8,
+    "Gurmukhi": 6,
+    "Bengali": 3,
+    "Oriya": 2,
+    "Latin": 2
+   },
+   "lost_by_category": {
+    "Lo": 1061,
+    "Mn": 31,
+    "So": 13,
+    "Ll": 10,
+    "Lu": 10,
+    "Sk": 3,
+    "Po": 2,
+    "Zs": 2,
+    "Lm": 1,
+    "Ps": 1,
+    "Pe": 1,
+    "Sm": 1
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+0300 COMBINING GRAVE ACCENT",
+    "U+1FEF GREEK VARIA",
+    "U+F93F CJK COMPATIBILITY IDEOGRAPH-F93F",
+    "U+F98A CJK COMPATIBILITY IDEOGRAPH-F98A",
+    "U+F9D5 CJK COMPATIBILITY IDEOGRAPH-F9D5",
+    "U+FA2C CJK COMPATIBILITY IDEOGRAPH-FA2C",
+    "U+FA79 CJK COMPATIBILITY IDEOGRAPH-FA79",
+    "U+FAC4 CJK COMPATIBILITY IDEOGRAPH-FAC4",
+    "U+2F806 CJK COMPATIBILITY IDEOGRAPH-2F806",
+    "U+2F851 CJK COMPATIBILITY IDEOGRAPH-2F851",
+    "U+2F89C CJK COMPATIBILITY IDEOGRAPH-2F89C",
+    "U+2F8E7 CJK COMPATIBILITY IDEOGRAPH-2F8E7",
+    "U+2F932 CJK COMPATIBILITY IDEOGRAPH-2F932",
+    "U+2F97D CJK COMPATIBILITY IDEOGRAPH-2F97D",
+    "U+2F9C8 CJK COMPATIBILITY IDEOGRAPH-2F9C8"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 150207,
+   "not_self_encoding": 1909,
+   "share": 0.012709128069930162,
+   "examples": [
+    "１０",
+    "นั้น",
+    "สุข",
+    "แก่",
+    "ความคิด",
+    "จะมี",
+    "ไม่ใช่",
+    "حَ",
+    "سَ",
+    "น่าจะ",
+    "ทรัพ",
+    "ครี",
+    "เป้า",
+    "ดึง",
+    "รุ่ง",
+    "ดาวน์",
+    " สิงหา",
+    "สิ่งแ",
+    "פֿ",
+    "礼"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 2.203004466098254,
+    "digits_Bengali": 2.204415372035977,
+    "digits_Gujarati": 2.2047502047502046,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 2.2047502047502046,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9999323029847614,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9784960690863171,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9997018231385244,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9999063495036523,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   }
+  },
+  "composition": {
+   "ordinary_entries": 151655,
+   "special_entries": 14,
+   "by_script": {
+    "Latin": 94724,
+    "Han": 25780,
+    "digits/symbols": 8292,
+    "Cyrillic": 4142,
+    "Arabic": 3973,
+    "Hangul": 3572,
+    "Hebrew": 3179,
+    "Thai": 2549,
+    "Kana": 1797,
+    "partial-UTF-8": 1448,
+    "Common/other": 1101,
+    "whitespace": 441,
+    "Greek": 233,
+    "Armenian": 73,
+    "Devanagari": 56,
+    "Bengali": 39,
+    "Myanmar": 36,
+    "Nko": 32,
+    "Malayalam": 31,
+    "Syriac": 26,
+    "Tamil": 25,
+    "Kannada": 25,
+    "Sinhala": 25,
+    "Gujarati": 16,
+    "Telugu": 14,
+    "Gurmukhi": 10,
+    "Thaana": 8,
+    "Oriya": 7,
+    "Ol_Chiki": 1
+   },
+   "indic_share": 0.0014770366951303946,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 14,
+   "collide": 14,
+   "share": 1.0,
+   "examples": [
+    "<|endoftext|>",
+    "<|im_start|>",
+    "<|im_end|>",
+    "<|object_ref_start|>",
+    "<|object_ref_end|>",
+    "<|box_start|>",
+    "<|box_end|>",
+    "<|quad_start|>",
+    "<|quad_end|>",
+    "<|vision_start|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 146693,
+    "inside_character": 38377,
+    "share": 0.26161439196144326
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 244466,
+    "inside_character": 97501,
+    "share": 0.39883255749265745
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 163308,
+    "inside_character": 82193,
+    "share": 0.5033005119161339
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 137802,
+    "inside_character": 59110,
+    "share": 0.4289487815851729
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 34008,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 204845,
+    "inside_character": 64720,
+    "share": 0.31594620322683004
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 3801439.501542155,
+   "items_bytes_per_second_min": 3702516.5045150123,
+   "items_bytes_per_second_max": 3830146.3439256917,
+   "relative_to_reference": 0.6710012845818839,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00027,
+    "10KB": 0.00309,
+    "100KB": 0.02814
+   }
+  }
+ },
+ "Qwen3.5": {
+  "vocab_size": 248070,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": {
+    "type": "NFC"
+   },
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?[\\p{L}\\p{M}]+|\\p{N}| ?[^\\s\\p{L}\\p{M}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": false,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 1136,
+   "lost_by_utf8_lead_byte": {
+    "0xCC": 16,
+    "0xCD": 6,
+    "0xCE": 1,
+    "0xE0": 36,
+    "0xE1": 20,
+    "0xE2": 8,
+    "0xEF": 494,
+    "0xF0": 555
+   },
+   "lost_by_script": {
+    "Han": 1002,
+    "Common/other": 58,
+    "Hebrew": 34,
+    "Greek": 21,
+    "Devanagari": 8,
+    "Gurmukhi": 6,
+    "Bengali": 3,
+    "Oriya": 2,
+    "Latin": 2
+   },
+   "lost_by_category": {
+    "Lo": 1061,
+    "Mn": 31,
+    "So": 13,
+    "Ll": 10,
+    "Lu": 10,
+    "Sk": 3,
+    "Po": 2,
+    "Zs": 2,
+    "Lm": 1,
+    "Ps": 1,
+    "Pe": 1,
+    "Sm": 1
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+0300 COMBINING GRAVE ACCENT",
+    "U+1FEF GREEK VARIA",
+    "U+F93F CJK COMPATIBILITY IDEOGRAPH-F93F",
+    "U+F98A CJK COMPATIBILITY IDEOGRAPH-F98A",
+    "U+F9D5 CJK COMPATIBILITY IDEOGRAPH-F9D5",
+    "U+FA2C CJK COMPATIBILITY IDEOGRAPH-FA2C",
+    "U+FA79 CJK COMPATIBILITY IDEOGRAPH-FA79",
+    "U+FAC4 CJK COMPATIBILITY IDEOGRAPH-FAC4",
+    "U+2F806 CJK COMPATIBILITY IDEOGRAPH-2F806",
+    "U+2F851 CJK COMPATIBILITY IDEOGRAPH-2F851",
+    "U+2F89C CJK COMPATIBILITY IDEOGRAPH-2F89C",
+    "U+2F8E7 CJK COMPATIBILITY IDEOGRAPH-2F8E7",
+    "U+2F932 CJK COMPATIBILITY IDEOGRAPH-2F932",
+    "U+2F97D CJK COMPATIBILITY IDEOGRAPH-2F97D",
+    "U+2F9C8 CJK COMPATIBILITY IDEOGRAPH-2F9C8"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 247112,
+   "not_self_encoding": 203,
+   "share": 0.0008214898507559325,
+   "examples": [
+    "１０",
+    "阿拉伯",
+    "全心全意为人民",
+    "勤勤恳恳",
+    " задолжен",
+    " penerb",
+    " terdapat",
+    " selanjutnya",
+    " بنسبة",
+    " психи",
+    " членов",
+    " калорий",
+    " фактически",
+    " penerapan",
+    "سبانيا",
+    " Документы",
+    " рассматрив",
+    " المصنع",
+    "นักพนัน",
+    " аэропор"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 2.203004466098254,
+    "digits_Bengali": 2.204415372035977,
+    "digits_Gujarati": 2.2047502047502046,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 2.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 2.2047502047502046,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9998534820002637,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9518510632388747,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9990350424977859,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9996835021321961,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   }
+  },
+  "composition": {
+   "ordinary_entries": 248056,
+   "special_entries": 14,
+   "by_script": {
+    "Latin": 138253,
+    "Han": 54540,
+    "Cyrillic": 18580,
+    "Arabic": 8777,
+    "Hangul": 6807,
+    "Thai": 5716,
+    "digits/symbols": 4537,
+    "Kana": 4326,
+    "Greek": 1543,
+    "partial-UTF-8": 944,
+    "Devanagari": 936,
+    "Hebrew": 516,
+    "Bengali": 514,
+    "whitespace": 440,
+    "Common/other": 354,
+    "Tamil": 256,
+    "Malayalam": 190,
+    "Telugu": 176,
+    "Kannada": 132,
+    "Myanmar": 109,
+    "Gujarati": 106,
+    "Armenian": 87,
+    "Oriya": 68,
+    "Sinhala": 66,
+    "Gurmukhi": 50,
+    "Thaana": 33
+   },
+   "indic_share": 0.009788112361724772,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 14,
+   "collide": 14,
+   "share": 1.0,
+   "examples": [
+    "<|endoftext|>",
+    "<|im_start|>",
+    "<|im_end|>",
+    "<|object_ref_start|>",
+    "<|object_ref_end|>",
+    "<|box_start|>",
+    "<|box_end|>",
+    "<|quad_start|>",
+    "<|quad_end|>",
+    "<|vision_start|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 67227,
+    "inside_character": 132,
+    "share": 0.001963496809317685
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 106995,
+    "inside_character": 4202,
+    "share": 0.03927286321790738
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 74627,
+    "inside_character": 22578,
+    "share": 0.3025446554196202
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 59020,
+    "inside_character": 10146,
+    "share": 0.17190782785496442
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 33822,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 89765,
+    "inside_character": 918,
+    "share": 0.010226703057984739
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 4380049.26913485,
+   "items_bytes_per_second_min": 4249965.733386061,
+   "items_bytes_per_second_max": 4396916.846370129,
+   "relative_to_reference": 0.7732856986320911,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00017,
+    "10KB": 0.00184,
+    "100KB": 0.0177
+   }
+  }
+ },
+ "Evon-v3.3": {
+  "vocab_size": 163072,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]*[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]+|[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]+[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]*|\\p{N}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n/]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 160504,
+   "not_self_encoding": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 1.2030044660982542,
+    "digits_Bengali": 1.2044153720359771,
+    "digits_Gujarati": 1.2047502047502048,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 1.7973028197793217,
+    "digits_Kannada": 1.2047502047502048,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9997053160975993,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0597961371441031,
+    "nfc_over_original": 0.9998909824300016,
+    "no_zw_over_original": 0.9326816505260098,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.9134567187198767,
+    "nfc_over_original": 0.874089068825911,
+    "no_zw_over_original": 0.9986504723346828,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 0.9592544859720432,
+    "nfc_over_original": 0.9080251809259443,
+    "no_zw_over_original": 0.9995290968573411,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 162077,
+   "special_entries": 995,
+   "by_script": {
+    "Latin": 88341,
+    "Arabic": 9365,
+    "Cyrillic": 7685,
+    "Devanagari": 6039,
+    "Malayalam": 5778,
+    "Telugu": 5475,
+    "Bengali": 5265,
+    "Kannada": 5006,
+    "Tamil": 4917,
+    "Hangul": 4439,
+    "digits/symbols": 4175,
+    "Gujarati": 3984,
+    "Han": 3617,
+    "partial-UTF-8": 1573,
+    "Greek": 1505,
+    "Kana": 1440,
+    "Armenian": 1089,
+    "Hebrew": 957,
+    "Common/other": 547,
+    "Thai": 544,
+    "whitespace": 129,
+    "Gurmukhi": 127,
+    "Myanmar": 80
+   },
+   "indic_share": 0.2257630632353758,
+   "cross_word_entries": 67,
+   "cross_word_by_script": {
+    "digits/symbols": 67
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 995,
+   "collide": 995,
+   "share": 1.0,
+   "examples": [
+    "<unk>",
+    "<s>",
+    "</s>",
+    "[INST]",
+    "[/INST]",
+    "[AVAILABLE_TOOLS]",
+    "[/AVAILABLE_TOOLS]",
+    "[TOOL_RESULTS]",
+    "[/TOOL_RESULTS]",
+    "[TOOL_CALLS]"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 49878,
+    "inside_character": 58,
+    "share": 0.0011628373230682866
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 54013,
+    "inside_character": 190,
+    "share": 0.0035176716716346064
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 50846,
+    "inside_character": 2630,
+    "share": 0.05172481611139519
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 39336,
+    "inside_character": 1446,
+    "share": 0.036760219646125684
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 34148,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 48998,
+    "inside_character": 103,
+    "share": 0.0021021266174129556
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 6363894.310127444,
+   "items_bytes_per_second_min": 6131897.03686941,
+   "items_bytes_per_second_max": 6409129.985417646,
+   "relative_to_reference": 1.1232024507640934,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00015,
+    "10KB": 0.00157,
+    "100KB": 0.0149
+   }
+  }
+ },
+ "Sarvam-30B": {
+  "vocab_size": 262144,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": true,
+   "normalizer": {
+    "type": "Replace",
+    "pattern": {
+     "String": " "
+    },
+    "content": "▁"
+   },
+   "pre_tokenizer": {
+    "type": "Split",
+    "pattern": {
+     "Regex": " "
+    },
+    "behavior": "MergedWithPrevious",
+    "invert": false
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 1,
+   "lost_by_utf8_lead_byte": {
+    "0xE2": 1
+   },
+   "lost_by_script": {
+    "Common/other": 1
+   },
+   "lost_by_category": {
+    "So": 1
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+2581 LOWER ONE EIGHTH BLOCK"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 262005,
+   "not_self_encoding": 1446,
+   "share": 0.005518978645445698,
+   "examples": [
+    "\u0001",
+    "Z",
+    "ಕ್ರಿಯ",
+    " కేవలం",
+    " తెలుగు",
+    "ལ་བའི",
+    " ખેલાડી",
+    " བཟང་པོ",
+    " లేవు",
+    " བཞག་པ",
+    " రిడిల్",
+    "ེ་མ",
+    " స్క్రీ",
+    " ಕ್ರಿ",
+    " దూరంగా",
+    " ཇོ་བོ",
+    " వెలు",
+    " ਸਾਬਤ",
+    "വർത്തനം",
+    " ఫిల్"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 0.9419407226958993,
+    "digits_Bengali": 0.6995094031071136,
+    "digits_Gujarati": 1.1036036036036037,
+    "digits_Gurmukhi": 1.1821151490404247,
+    "digits_Oriya": 0.9434959349593496,
+    "digits_Tamil": 2.2361850184199756,
+    "digits_Telugu": 1.7797302819779321,
+    "digits_Kannada": 1.151105651105651,
+    "digits_Malayalam": 1.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.999817609776116,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0381321476150107,
+    "nfc_over_original": 0.9999480959878199,
+    "no_zw_over_original": 0.9978373328258274,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0516692964660506,
+    "nfc_over_original": 1.002354296591279,
+    "no_zw_over_original": 0.9992235830390462,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0579780755176613,
+    "nfc_over_original": 1.001857490864799,
+    "no_zw_over_original": 0.9996954933008526,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 262133,
+   "special_entries": 11,
+   "by_script": {
+    "Latin": 155076,
+    "Han": 19260,
+    "Devanagari": 13638,
+    "Cyrillic": 13397,
+    "Bengali": 9786,
+    "digits/symbols": 8687,
+    "Arabic": 8321,
+    "Telugu": 4284,
+    "Kannada": 4173,
+    "Malayalam": 3993,
+    "Gujarati": 3951,
+    "Tamil": 3834,
+    "Gurmukhi": 3798,
+    "Oriya": 3428,
+    "Common/other": 2386,
+    "Meetei_Mayek": 2343,
+    "Ol_Chiki": 1351,
+    "Greek": 182,
+    "partial-UTF-8": 128,
+    "whitespace": 74,
+    "Syriac": 38,
+    "Myanmar": 4,
+    "Nko": 1
+   },
+   "indic_share": 0.2082110989459549,
+   "cross_word_entries": 1,
+   "cross_word_by_script": {
+    "digits/symbols": 1
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 11,
+   "collide": 11,
+   "share": 1.0,
+   "examples": [
+    "<pad>",
+    "<eos>",
+    "<bos>",
+    "<unk>",
+    "[@BOS@]",
+    "<|image_soft_token|>",
+    "<|end_of_turn|>",
+    "<unused6242>",
+    "<unused6243>",
+    "<|start_of_image|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 42838,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 56775,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 38903,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 31828,
+    "inside_character": 643,
+    "share": 0.020202337564408698
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 32872,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 51234,
+    "inside_character": 0,
+    "share": 0.0
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 6636497.5281505855,
+   "items_bytes_per_second_min": 6541361.3691985505,
+   "items_bytes_per_second_max": 6669785.989850287,
+   "relative_to_reference": 1.1720406636103444,
+   "passes_per_timing": 3,
+   "single_string_seconds": {
+    "1KB": 0.00011,
+    "10KB": 0.00135,
+    "100KB": 0.01307
+   }
+  }
+ },
+ "Gemma-4": {
+  "vocab_size": 262144,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": true,
+   "normalizer": {
+    "type": "Replace",
+    "pattern": {
+     "String": " "
+    },
+    "content": "▁"
+   },
+   "pre_tokenizer": {
+    "type": "Split",
+    "pattern": {
+     "String": " "
+    },
+    "behavior": "MergedWithPrevious",
+    "invert": false
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 1,
+   "lost_by_utf8_lead_byte": {
+    "0xE2": 1
+   },
+   "lost_by_script": {
+    "Common/other": 1
+   },
+   "lost_by_category": {
+    "So": 1
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+2581 LOWER ONE EIGHTH BLOCK"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 261992,
+   "not_self_encoding": 6412,
+   "share": 0.024474029741366147,
+   "examples": [
+    "[multimodal]",
+    "<unused135>",
+    "<unused455>",
+    "<unused775>",
+    "<unused1095>",
+    "<unused1415>",
+    "<unused1735>",
+    "<unused2055>",
+    "<unused2375>",
+    "<unused2695>",
+    "<unused3015>",
+    "<unused3335>",
+    "<unused3655>",
+    "<unused3975>",
+    "<unused4295>",
+    "<unused4615>",
+    "<unused4935>",
+    "<unused5255>",
+    "<unused5575>",
+    "<unused5895>"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 0.9419407226958993,
+    "digits_Bengali": 0.6995094031071136,
+    "digits_Gujarati": 1.1404586404586405,
+    "digits_Gurmukhi": 1.615761535320539,
+    "digits_Oriya": 1.2032520325203253,
+    "digits_Tamil": 2.643061809250921,
+    "digits_Telugu": 3.003269309358398,
+    "digits_Kannada": 1.2047502047502048,
+    "digits_Malayalam": 1.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.999817609776116,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0340499295785548,
+    "nfc_over_original": 0.9999071365556949,
+    "no_zw_over_original": 1.0193465508969062,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0516692964660506,
+    "nfc_over_original": 1.002354296591279,
+    "no_zw_over_original": 0.9992235830390462,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0581069557802412,
+    "nfc_over_original": 1.0018577171397247,
+    "no_zw_over_original": 0.9996954562066025,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 262120,
+   "special_entries": 24,
+   "by_script": {
+    "Latin": 158865,
+    "Han": 20089,
+    "Devanagari": 13638,
+    "Cyrillic": 13397,
+    "Bengali": 9786,
+    "digits/symbols": 8864,
+    "Arabic": 8321,
+    "Hangul": 4678,
+    "Kana": 4074,
+    "Common/other": 3953,
+    "Tamil": 3834,
+    "Thai": 2142,
+    "Malayalam": 1926,
+    "Telugu": 1764,
+    "Greek": 1496,
+    "Gujarati": 1316,
+    "Kannada": 1238,
+    "Hebrew": 801,
+    "Sinhala": 524,
+    "Myanmar": 427,
+    "Armenian": 245,
+    "Gurmukhi": 237,
+    "partial-UTF-8": 128,
+    "whitespace": 104,
+    "Oriya": 100,
+    "Thaana": 93,
+    "Syriac": 38,
+    "Ol_Chiki": 31,
+    "Meetei_Mayek": 10,
+    "Nko": 1
+   },
+   "indic_share": 0.12925377689607814,
+   "cross_word_entries": 1,
+   "cross_word_by_script": {
+    "digits/symbols": 1
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 24,
+   "collide": 24,
+   "share": 1.0,
+   "examples": [
+    "<pad>",
+    "<eos>",
+    "<bos>",
+    "<unk>",
+    "<mask>",
+    "<|tool>",
+    "<tool|>",
+    "<|tool_call>",
+    "<tool_call|>",
+    "<|tool_response>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 42838,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 63587,
+    "inside_character": 8,
+    "share": 0.00012581187978674886
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 38903,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 31824,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 32872,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 51234,
+    "inside_character": 0,
+    "share": 0.0
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 6571281.130788463,
+   "items_bytes_per_second_min": 6237928.5473958375,
+   "items_bytes_per_second_max": 6579144.41270928,
+   "relative_to_reference": 1.15898536466922,
+   "passes_per_timing": 3,
+   "single_string_seconds": {
+    "1KB": 0.00011,
+    "10KB": 0.0014,
+    "100KB": 0.01372
+   }
+  }
+ },
+ "BLOOM": {
+  "vocab_size": 250680,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": null,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": " ?[^(\\s|[.,!?…。，、।۔،])]+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [
+   "0x0B",
+   "0xC0",
+   "0xC1",
+   "0xF5",
+   "0xF6",
+   "0xF7",
+   "0xF8",
+   "0xF9",
+   "0xFA",
+   "0xFB",
+   "0xFC",
+   "0xFD",
+   "0xFE",
+   "0xFF"
+  ],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 249225,
+   "not_self_encoding": 1,
+   "share": 4.012438559534557e-06,
+   "examples": [
+    " <unk>"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 1.8837,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "1": 1163,
+     "2": 8837
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.4578102189781022,
+    "scientific": 0.651890482398957,
+    "thousands_separator": 0.47295066935631763,
+    "years_1900_2030": 0.25763358778625955,
+    "digits_Devanagari": 0.6256597645148193,
+    "digits_Bengali": 0.6569910057236305,
+    "digits_Gujarati": 0.8947583947583948,
+    "digits_Gurmukhi": 1.0894242547978767,
+    "digits_Oriya": 0.8540650406504066,
+    "digits_Tamil": 2.0,
+    "digits_Telugu": 1.8238659583163057,
+    "digits_Kannada": 0.9664209664209664,
+    "digits_Malayalam": 1.0209876543209877
+   },
+   "running_text": {
+    "digit_tokens": 38953,
+    "share_fused_with_non_digit": 0.23020049803609477,
+    "numbers": 36369,
+    "share_context_dependent": 0.038934257197063435
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9997371941896025,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0556448168561492,
+    "nfc_over_original": 0.9998779718928593,
+    "no_zw_over_original": 1.0257886066423967,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0348848975461675,
+    "nfc_over_original": 0.9900834809005818,
+    "no_zw_over_original": 0.9995193523905894,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.047846593024699,
+    "nfc_over_original": 0.99357701377684,
+    "no_zw_over_original": 0.9996276529725704,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 250676,
+   "special_entries": 4,
+   "by_script": {
+    "Latin": 119940,
+    "Han": 30566,
+    "Arabic": 20680,
+    "Devanagari": 16100,
+    "Bengali": 10605,
+    "digits/symbols": 8142,
+    "Telugu": 6651,
+    "Kannada": 6421,
+    "Tamil": 6198,
+    "Malayalam": 5946,
+    "Gujarati": 5678,
+    "Gurmukhi": 5376,
+    "Oriya": 4673,
+    "partial-UTF-8": 1451,
+    "Cyrillic": 725,
+    "Hangul": 341,
+    "Common/other": 328,
+    "whitespace": 321,
+    "Kana": 203,
+    "Greek": 192,
+    "Hebrew": 51,
+    "Armenian": 50,
+    "Thai": 38
+   },
+   "indic_share": 0.26986229236145465,
+   "cross_word_entries": 228,
+   "cross_word_by_script": {
+    "digits/symbols": 228
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 4,
+   "collide": 4,
+   "share": 1.0,
+   "examples": [
+    "<unk>",
+    "<s>",
+    "</s>",
+    "<pad>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 40832,
+    "inside_character": 3,
+    "share": 7.34717868338558e-05
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 48145,
+    "inside_character": 116,
+    "share": 0.00240938830615848
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 38506,
+    "inside_character": 60,
+    "share": 0.0015581987222770476
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 31216,
+    "inside_character": 34,
+    "share": 0.001089185033316248
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 32771,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 44447,
+    "inside_character": 65,
+    "share": 0.0014624159110851126
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 4401897.278746037,
+   "items_bytes_per_second_min": 4192637.206764153,
+   "items_bytes_per_second_max": 4412157.661163717,
+   "relative_to_reference": 0.7767851776070964,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.0002,
+    "10KB": 0.00215,
+    "100KB": 0.02001
+   }
+  }
+ },
+ "BrahmicTok-131K": {
+  "vocab_size": 131072,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]*[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]+(?i:'s|'t|'re|'ve|'m|'ll|'d)?|[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]+[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]*(?i:'s|'t|'re|'ve|'m|'ll|'d)?|\\p{N}{1,3}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n/]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [
+   "0xC0",
+   "0xC1",
+   "0xF5",
+   "0xF6",
+   "0xF7",
+   "0xF8",
+   "0xF9",
+   "0xFA",
+   "0xFB",
+   "0xFC",
+   "0xFD",
+   "0xFE",
+   "0xFF"
+  ],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 129410,
+   "not_self_encoding": 135,
+   "share": 0.0010431960435824126,
+   "examples": [
+    " I'",
+    " ୦",
+    " ୬",
+    " ୴",
+    " ੨",
+    " ੮",
+    " ૪",
+    " ൘",
+    " ൞",
+    " ൫",
+    " ൱",
+    " ൷",
+    " ೪",
+    " ০",
+    " ৬",
+    " ৶",
+    " ௨",
+    " ௮",
+    " ౧",
+    " ౭"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 2.9,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "2": 1000,
+     "3": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.583941605839416,
+    "scientific": 0.9126466753585397,
+    "thousands_separator": 0.5501558774986246,
+    "years_1900_2030": 0.75,
+    "digits_Devanagari": 1.1124644742184329,
+    "digits_Bengali": 1.0928045789043337,
+    "digits_Gujarati": 1.183046683046683,
+    "digits_Gurmukhi": 1.204164965291956,
+    "digits_Oriya": 1.1784552845528455,
+    "digits_Tamil": 1.2046663937781417,
+    "digits_Telugu": 1.2043318348998775,
+    "digits_Kannada": 1.2047502047502048,
+    "digits_Malayalam": 1.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 39877,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.999710793197856,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0316144422193427,
+    "nfc_over_original": 0.9999263753092237,
+    "no_zw_over_original": 0.9814907527388385,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.037957014262961,
+    "nfc_over_original": 1.0127239213300165,
+    "no_zw_over_original": 0.9987115016374667,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0439700423887022,
+    "nfc_over_original": 1.0091366321846653,
+    "no_zw_over_original": 0.999692517186093,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 130716,
+   "special_entries": 356,
+   "by_script": {
+    "Latin": 107848,
+    "digits/symbols": 6514,
+    "Devanagari": 4002,
+    "Bengali": 2149,
+    "Malayalam": 1783,
+    "Gujarati": 1720,
+    "Kannada": 1415,
+    "Telugu": 1380,
+    "partial-UTF-8": 1306,
+    "Tamil": 1047,
+    "Oriya": 645,
+    "Gurmukhi": 580,
+    "whitespace": 305,
+    "Common/other": 18,
+    "Kana": 4
+   },
+   "indic_share": 0.11261819517121087,
+   "cross_word_entries": 163,
+   "cross_word_by_script": {
+    "digits/symbols": 163
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 356,
+   "collide": 356,
+   "share": 1.0,
+   "examples": [
+    "<|begin_of_text|>",
+    "<|end_of_text|>",
+    "<|pad|>",
+    "<|unk|>",
+    "<|sep|>",
+    "<|cls|>",
+    "<|mask|>",
+    "<|newline|>",
+    "<|paragraph|>",
+    "<|document|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 50842,
+    "inside_character": 80,
+    "share": 0.0015735022225718894
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 66888,
+    "inside_character": 604,
+    "share": 0.009030020332496114
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 54855,
+    "inside_character": 330,
+    "share": 0.006015859994531037
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 44519,
+    "inside_character": 263,
+    "share": 0.005907590017745232
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 32902,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 66783,
+    "inside_character": 565,
+    "share": 0.008460236886632826
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 6231222.518199443,
+   "items_bytes_per_second_min": 6080094.189863313,
+   "items_bytes_per_second_max": 6241452.19215987,
+   "relative_to_reference": 1.1004669472647897,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00015,
+    "10KB": 0.00157,
+    "100KB": 0.01517
+   }
+  }
+ },
+ "Mistral-Nemo": {
+  "vocab_size": 131072,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]*[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]+|[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]+[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]*|\\p{N}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n/]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 128637,
+   "not_self_encoding": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 1.2030044660982542,
+    "digits_Bengali": 1.2044153720359771,
+    "digits_Gujarati": 2.097870597870598,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 1.2047502047502048,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9997899499111327,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.019092468489969,
+    "nfc_over_original": 0.9999573828828349,
+    "no_zw_over_original": 0.9622838513088782,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.9470559406287195,
+    "nfc_over_original": 0.925421830147728,
+    "no_zw_over_original": 0.9989778057830988,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 0.9745835449911542,
+    "nfc_over_original": 0.9475030215978559,
+    "no_zw_over_original": 0.9996671863231096,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 130072,
+   "special_entries": 1000,
+   "by_script": {
+    "Latin": 88285,
+    "Arabic": 9365,
+    "Cyrillic": 7685,
+    "Hangul": 4439,
+    "digits/symbols": 4077,
+    "Han": 3617,
+    "Greek": 1505,
+    "Devanagari": 1502,
+    "Kana": 1440,
+    "partial-UTF-8": 1435,
+    "Armenian": 1089,
+    "Hebrew": 957,
+    "Telugu": 885,
+    "Bengali": 792,
+    "Common/other": 547,
+    "Thai": 544,
+    "Kannada": 532,
+    "Tamil": 514,
+    "Malayalam": 360,
+    "Gujarati": 166,
+    "whitespace": 129,
+    "Gurmukhi": 127,
+    "Myanmar": 80
+   },
+   "indic_share": 0.03750230641490867,
+   "cross_word_entries": 67,
+   "cross_word_by_script": {
+    "digits/symbols": 67
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 1000,
+   "collide": 1000,
+   "share": 1.0,
+   "examples": [
+    "<unk>",
+    "<s>",
+    "</s>",
+    "[INST]",
+    "[/INST]",
+    "[AVAILABLE_TOOLS]",
+    "[/AVAILABLE_TOOLS]",
+    "[TOOL_RESULTS]",
+    "[/TOOL_RESULTS]",
+    "[TOOL_CALLS]"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 60866,
+    "inside_character": 244,
+    "share": 0.00400880623007919
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 92835,
+    "inside_character": 3854,
+    "share": 0.0415145149997307
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 70391,
+    "inside_character": 3487,
+    "share": 0.04953758292963589
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 56077,
+    "inside_character": 2192,
+    "share": 0.039089109617133584
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 34149,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 76782,
+    "inside_character": 1545,
+    "share": 0.02012190357114949
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 5864865.159954811,
+   "items_bytes_per_second_min": 5666801.998107103,
+   "items_bytes_per_second_max": 5887056.313260617,
+   "relative_to_reference": 1.036246356487064,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00016,
+    "10KB": 0.0017,
+    "100KB": 0.01648
+   }
+  }
+ },
+ "o200k": {
+  "vocab_size": 200019,
+  "pipeline": {
+   "model": "tiktoken BPE",
+   "normalizer": null,
+   "pre_tokenizer": "tiktoken regex"
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 198438,
+   "not_self_encoding": 14,
+   "share": 7.055100333605459e-05,
+   "examples": [
+    " I'",
+    "\n//",
+    "\r\n//",
+    "\n///",
+    "\n\n//",
+    "\n//\n//",
+    " 亚洲AV",
+    "\r\n\r\n//",
+    "无码AV",
+    "\n\n\n//",
+    " 天天中彩票APP",
+    "亚洲AV",
+    "<|endoftext|>",
+    "<|endofprompt|>"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 2.9,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "2": 1000,
+     "3": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.583941605839416,
+    "scientific": 0.9126466753585397,
+    "thousands_separator": 0.5501558774986246,
+    "years_1900_2030": 0.75,
+    "digits_Devanagari": 1.1124644742184329,
+    "digits_Bengali": 1.0928045789043337,
+    "digits_Gujarati": 1.183046683046683,
+    "digits_Gurmukhi": 2.0110249081257656,
+    "digits_Oriya": 2.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 1.918099918099918,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 39877,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.999710943672557,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0311068171504691,
+    "nfc_over_original": 0.9999268074890577,
+    "no_zw_over_original": 0.9826387364044911,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.041588509566429,
+    "nfc_over_original": 1.0128981545992104,
+    "no_zw_over_original": 0.9986958929560356,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.047003860326373,
+    "nfc_over_original": 1.009190208808563,
+    "no_zw_over_original": 0.9996929285839621,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 200000,
+   "special_entries": 2,
+   "by_script": {
+    "Latin": 134851,
+    "Cyrillic": 14209,
+    "Arabic": 7959,
+    "Han": 7476,
+    "digits/symbols": 7412,
+    "Devanagari": 3882,
+    "Common/other": 2449,
+    "Hangul": 2360,
+    "Hebrew": 2354,
+    "Bengali": 2048,
+    "Armenian": 1728,
+    "Malayalam": 1640,
+    "partial-UTF-8": 1562,
+    "Gujarati": 1559,
+    "Thai": 1524,
+    "Greek": 1507,
+    "Telugu": 1280,
+    "Kannada": 1273,
+    "Tamil": 951,
+    "Kana": 726,
+    "whitespace": 434,
+    "Sinhala": 281,
+    "Gurmukhi": 277,
+    "Myanmar": 227,
+    "Oriya": 31
+   },
+   "indic_share": 0.064705,
+   "cross_word_entries": 194,
+   "cross_word_by_script": {
+    "digits/symbols": 194
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 2,
+   "collide": 0,
+   "note": "encode_ordinary never parses specials"
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 50869,
+    "inside_character": 84,
+    "share": 0.001651300399064263
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 67289,
+    "inside_character": 666,
+    "share": 0.009897605849395889
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 54953,
+    "inside_character": 360,
+    "share": 0.00655105271777701
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 44580,
+    "inside_character": 272,
+    "share": 0.006101390758187528
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 32536,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 67482,
+    "inside_character": 762,
+    "share": 0.011291900062238819
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 24856953.070755083,
+   "items_bytes_per_second_min": 23012934.48999668,
+   "items_bytes_per_second_max": 25016779.480754085,
+   "relative_to_reference": 4.389456523739519,
+   "passes_per_timing": 7,
+   "single_string_seconds": {
+    "1KB": 5e-05,
+    "10KB": 0.00033,
+    "100KB": 0.00348
+   }
+  }
+ },
+ "Param-1-2.9B": {
+  "vocab_size": 256011,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": true,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Metaspace",
+    "replacement": "▁",
+    "prepend_scheme": "first",
+    "split": false
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 1,
+   "lost_by_utf8_lead_byte": {
+    "0xE2": 1
+   },
+   "lost_by_script": {
+    "Common/other": 1
+   },
+   "lost_by_category": {
+    "So": 1
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+2581 LOWER ONE EIGHTH BLOCK"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 255877,
+   "not_self_encoding": 80759,
+   "share": 0.315616487609281,
+   "examples": [
+    "<unk>",
+    "vironment",
+    "Over",
+    "ске",
+    "abung",
+    "ublice",
+    "تب",
+    "ammelt",
+    "geoning",
+    "Forum",
+    "methods",
+    "Course",
+    "зера",
+    "owują",
+    "데이트",
+    "FRING",
+    "njega",
+    "供应链",
+    "streek",
+    "گام"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 1.2013804303694682,
+    "digits_Bengali": 0.9746524938675388,
+    "digits_Gujarati": 3.2047502047502046,
+    "digits_Gurmukhi": 3.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 3.2046663937781417,
+    "digits_Telugu": 3.2043318348998775,
+    "digits_Kannada": 3.2047502047502046,
+    "digits_Malayalam": 3.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71063,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.00030245538783029504
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 0.9999289293202089,
+    "nfc_over_original": 0.9999644646601045,
+    "no_zw_over_original": 0.9998756263103656,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0269083795832954,
+    "nfc_over_original": 0.9999431352925121,
+    "no_zw_over_original": 1.0135224274406331,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.908541636909013,
+    "nfc_over_original": 0.8856591915440651,
+    "no_zw_over_original": 0.9990429938580203,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 0.9483551853939736,
+    "nfc_over_original": 0.9168591224018475,
+    "no_zw_over_original": 0.9996726737102435,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 256005,
+   "special_entries": 6,
+   "by_script": {
+    "Latin": 204007,
+    "Cyrillic": 11624,
+    "Han": 9463,
+    "Arabic": 7882,
+    "Greek": 4112,
+    "Kana": 3024,
+    "digits/symbols": 2756,
+    "Devanagari": 2602,
+    "Hangul": 2549,
+    "Hebrew": 2189,
+    "Thai": 1244,
+    "Bengali": 1099,
+    "Armenian": 808,
+    "Tamil": 573,
+    "Telugu": 531,
+    "Common/other": 498,
+    "Malayalam": 461,
+    "Kannada": 419,
+    "partial-UTF-8": 128,
+    "whitespace": 36
+   },
+   "indic_share": 0.022206597527392045,
+   "cross_word_entries": 2,
+   "cross_word_by_script": {
+    "digits/symbols": 2
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 6,
+   "collide": 6,
+   "share": 1.0,
+   "examples": [
+    "<pad>",
+    "<s>",
+    "</s>",
+    "<|im_start|>",
+    "<|im_end|>",
+    "<|endoftext|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 55258,
+    "inside_character": 21973,
+    "share": 0.3976437800861414
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 86904,
+    "inside_character": 65497,
+    "share": 0.7536707171131364
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 68986,
+    "inside_character": 43028,
+    "share": 0.623720754935784
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 53979,
+    "inside_character": 32114,
+    "share": 0.594935067341003
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 32808,
+    "inside_character": 971,
+    "share": 0.029596439892709096
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 76432,
+    "inside_character": 52213,
+    "share": 0.6831301025748377
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 7586544.323384772,
+   "items_bytes_per_second_min": 7352283.44297389,
+   "items_bytes_per_second_max": 7629793.503029281,
+   "relative_to_reference": 1.3421719978126219,
+   "passes_per_timing": 3,
+   "single_string_seconds": {
+    "1KB": 0.0001,
+    "10KB": 0.00124,
+    "100KB": 0.01118
+   }
+  }
+ },
+ "Param-1-5B": {
+  "vocab_size": 256000,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": true,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Metaspace",
+    "replacement": "▁",
+    "prepend_scheme": "first",
+    "split": false
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 1,
+   "lost_by_utf8_lead_byte": {
+    "0xE2": 1
+   },
+   "lost_by_script": {
+    "Common/other": 1
+   },
+   "lost_by_category": {
+    "So": 1
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+2581 LOWER ONE EIGHTH BLOCK"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 255869,
+   "not_self_encoding": 80759,
+   "share": 0.31562635567419267,
+   "examples": [
+    "<unk>",
+    "vironment",
+    "Over",
+    "ске",
+    "abung",
+    "ublice",
+    "تب",
+    "ammelt",
+    "geoning",
+    "Forum",
+    "methods",
+    "Course",
+    "зера",
+    "owują",
+    "데이트",
+    "FRING",
+    "njega",
+    "供应链",
+    "streek",
+    "گام"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 1.2013804303694682,
+    "digits_Bengali": 0.9746524938675388,
+    "digits_Gujarati": 3.2047502047502046,
+    "digits_Gurmukhi": 3.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 3.2046663937781417,
+    "digits_Telugu": 3.2043318348998775,
+    "digits_Kannada": 3.2047502047502046,
+    "digits_Malayalam": 3.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71063,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.00030245538783029504
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 0.9999289293202089,
+    "nfc_over_original": 0.9999644646601045,
+    "no_zw_over_original": 0.9998756263103656,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0269083795832954,
+    "nfc_over_original": 0.9999431352925121,
+    "no_zw_over_original": 1.0135224274406331,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.908541636909013,
+    "nfc_over_original": 0.8856591915440651,
+    "no_zw_over_original": 0.9990429938580203,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 0.9483551853939736,
+    "nfc_over_original": 0.9168591224018475,
+    "no_zw_over_original": 0.9996726737102435,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 255997,
+   "special_entries": 3,
+   "by_script": {
+    "Latin": 203999,
+    "Cyrillic": 11624,
+    "Han": 9463,
+    "Arabic": 7882,
+    "Greek": 4112,
+    "Kana": 3024,
+    "digits/symbols": 2756,
+    "Devanagari": 2602,
+    "Hangul": 2549,
+    "Hebrew": 2189,
+    "Thai": 1244,
+    "Bengali": 1099,
+    "Armenian": 808,
+    "Tamil": 573,
+    "Telugu": 531,
+    "Common/other": 498,
+    "Malayalam": 461,
+    "Kannada": 419,
+    "partial-UTF-8": 128,
+    "whitespace": 36
+   },
+   "indic_share": 0.02220729149169717,
+   "cross_word_entries": 2,
+   "cross_word_by_script": {
+    "digits/symbols": 2
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 3,
+   "collide": 3,
+   "share": 1.0,
+   "examples": [
+    "<pad>",
+    "<s>",
+    "</s>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 55258,
+    "inside_character": 21973,
+    "share": 0.3976437800861414
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 86904,
+    "inside_character": 65497,
+    "share": 0.7536707171131364
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 68986,
+    "inside_character": 43028,
+    "share": 0.623720754935784
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 53979,
+    "inside_character": 32114,
+    "share": 0.594935067341003
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 32808,
+    "inside_character": 971,
+    "share": 0.029596439892709096
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 76432,
+    "inside_character": 52213,
+    "share": 0.6831301025748377
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 7510471.232158778,
+   "items_bytes_per_second_min": 7371805.340490265,
+   "items_bytes_per_second_max": 7581810.163866771,
+   "relative_to_reference": 1.3290561773015617,
+   "passes_per_timing": 3,
+   "single_string_seconds": {
+    "1KB": 0.0001,
+    "10KB": 0.00111,
+    "100KB": 0.01247
+   }
+  }
+ },
+ "Param-2-17B-A2.4B": {
+  "vocab_size": 128000,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)| (?!\\h?\\p{N})\\h?(?:\\p{L}\\p{M}*)+|\\p{N}| ?[^\\s\\p{L}\\p{N}\\p{M}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 118605,
+   "not_self_encoding": 4088,
+   "share": 0.034467349605834495,
+   "examples": [
+    "\u0000",
+    "ǌ",
+    "н",
+    "Ԋ",
+    "ڧ",
+    "ࣤ",
+    "ল",
+    "઀",
+    "୍",
+    "ఛ",
+    "೨",
+    "බ",
+    "༄",
+    "࿐",
+    "ႝ",
+    "Ꙗ",
+    "ﭖ",
+    "ﰢ",
+    "ﳮ",
+    "ﶺ"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 2.203004466098254,
+    "digits_Bengali": 2.204415372035977,
+    "digits_Gujarati": 2.2047502047502046,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 2.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 2.2047502047502046,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 0.9999776700980283,
+    "nfc_over_original": 0.9999776700980283,
+    "no_zw_over_original": 0.9995310720585937,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0546770428015564,
+    "nfc_over_original": 0.9998132295719845,
+    "no_zw_over_original": 0.9069727626459144,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.9683887388525132,
+    "nfc_over_original": 0.9288503759544581,
+    "no_zw_over_original": 0.9986399580329908,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 0.9976300977584674,
+    "nfc_over_original": 0.9506270366347388,
+    "no_zw_over_original": 0.9995062703663474,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 119990,
+   "special_entries": 8010,
+   "by_script": {
+    "Latin": 33144,
+    "Devanagari": 26769,
+    "Bengali": 11534,
+    "digits/symbols": 5414,
+    "Telugu": 4935,
+    "Malayalam": 4933,
+    "Kannada": 4882,
+    "Arabic": 4654,
+    "Gujarati": 4632,
+    "Oriya": 4376,
+    "Tamil": 4195,
+    "Gurmukhi": 4074,
+    "Ol_Chiki": 2159,
+    "partial-UTF-8": 1385,
+    "Han": 1157,
+    "Cyrillic": 837,
+    "whitespace": 222,
+    "Kana": 174,
+    "Myanmar": 119,
+    "Thai": 93,
+    "Common/other": 90,
+    "Hangul": 68,
+    "Sinhala": 61,
+    "Meetei_Mayek": 55,
+    "Greek": 26,
+    "Thaana": 1,
+    "Armenian": 1
+   },
+   "indic_share": 0.6045837153096091,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 8010,
+   "collide": 8010,
+   "share": 1.0,
+   "examples": [
+    "<<|PAD|>>",
+    "<<|UNK|>>",
+    "<<|BOS|>>",
+    "<<|EOS|>>",
+    "<<|USER|>>",
+    "<<|/USER|>>",
+    "<<|ASSISTANT|>>",
+    "<<|/ASSISTANT|>>",
+    "<<|SYSTEM|>>",
+    "<<|/SYSTEM|>>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 43759,
+    "inside_character": 13,
+    "share": 0.00029708174318425923
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 63226,
+    "inside_character": 3111,
+    "share": 0.049204441210894255
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 50445,
+    "inside_character": 2062,
+    "share": 0.04087620180394489
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 39496,
+    "inside_character": 504,
+    "share": 0.01276078590236986
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 40660,
+    "inside_character": 2,
+    "share": 4.9188391539596654e-05
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 53655,
+    "inside_character": 681,
+    "share": 0.012692200167738327
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 4838554.955456748,
+   "items_bytes_per_second_min": 4699392.3694341155,
+   "items_bytes_per_second_max": 4878566.171460422,
+   "relative_to_reference": 0.8560119989115332,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00021,
+    "10KB": 0.00175,
+    "100KB": 0.01591
+   }
+  }
+ },
+ "LFM2.5-8B-A1B": {
+  "vocab_size": 125017,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|\\p{N}{1,3}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 123341,
+   "not_self_encoding": 45,
+   "share": 0.0003648421854857671,
+   "examples": [
+    " n't",
+    " long-term",
+    " African-American",
+    " and/or",
+    " full-time",
+    " self-esteem",
+    " well-known",
+    " two-thirds",
+    " one-third",
+    " dynamic_cast",
+    " const_cast",
+    " md5",
+    " set_",
+    " add_",
+    " read_",
+    " has_",
+    " generate_",
+    " encode_",
+    " uint16",
+    " uint64"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 2.9,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "2": 1000,
+     "3": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.583941605839416,
+    "scientific": 0.9126466753585397,
+    "thousands_separator": 0.5501558774986246,
+    "years_1900_2030": 0.75,
+    "digits_Devanagari": 1.1952902963865204,
+    "digits_Bengali": 1.6034341782502044,
+    "digits_Gujarati": 2.022113022113022,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 1.991869918699187,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 2.2047502047502046,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 39877,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 0.9999881349295808,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9998813492958081,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0288339222614842,
+    "nfc_over_original": 0.9999293286219081,
+    "no_zw_over_original": 0.964452296819788,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.9972834352482143,
+    "nfc_over_original": 0.973505627169843,
+    "no_zw_over_original": 0.9991294406393891,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0091548936604273,
+    "nfc_over_original": 0.980555413882797,
+    "no_zw_over_original": 0.9997449890345285,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 124897,
+   "special_entries": 120,
+   "by_script": {
+    "Latin": 86493,
+    "Arabic": 8200,
+    "Cyrillic": 6168,
+    "Han": 5642,
+    "digits/symbols": 5445,
+    "Hangul": 2816,
+    "Thai": 2197,
+    "Kana": 2052,
+    "partial-UTF-8": 1556,
+    "Devanagari": 889,
+    "Common/other": 461,
+    "Greek": 415,
+    "Gujarati": 304,
+    "Hebrew": 292,
+    "whitespace": 254,
+    "Malayalam": 233,
+    "Bengali": 226,
+    "Tamil": 210,
+    "Armenian": 207,
+    "Telugu": 203,
+    "Kannada": 185,
+    "Myanmar": 128,
+    "Sinhala": 125,
+    "Oriya": 106,
+    "Gurmukhi": 90
+   },
+   "indic_share": 0.019584137329159226,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 120,
+   "collide": 120,
+   "share": 1.0,
+   "examples": [
+    "<|pad|>",
+    "<|startoftext|>",
+    "<|endoftext|>",
+    "<|fim_pre|>",
+    "<|fim_mid|>",
+    "<|fim_suf|>",
+    "<|im_start|>",
+    "<|im_end|>",
+    "<|tool_list_start|>",
+    "<|tool_list_end|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 83257,
+    "inside_character": 135,
+    "share": 0.0016214852805169536
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 112176,
+    "inside_character": 2642,
+    "share": 0.023552274996434176
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 94317,
+    "inside_character": 4731,
+    "share": 0.05016062851871879
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 77416,
+    "inside_character": 2779,
+    "share": 0.03589697220212876
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 33640,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 107789,
+    "inside_character": 2113,
+    "share": 0.01960311349024483
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 4941647.933119976,
+   "items_bytes_per_second_min": 4849342.445395529,
+   "items_bytes_per_second_max": 5016707.96978862,
+   "relative_to_reference": 0.8749028549779151,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00023,
+    "10KB": 0.00263,
+    "100KB": 0.02501
+   }
+  }
+ },
+ "Granite-3.1-MoE": {
+  "vocab_size": 49152,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Digits",
+      "individual_digits": true
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": true
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [
+   "0xC0",
+   "0xC1",
+   "0xF1",
+   "0xF5",
+   "0xF6",
+   "0xF7",
+   "0xF8",
+   "0xF9",
+   "0xFA",
+   "0xFB",
+   "0xFC",
+   "0xFD",
+   "0xFE",
+   "0xFF"
+  ],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 48344,
+   "not_self_encoding": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 2.203004466098254,
+    "digits_Bengali": 2.204415372035977,
+    "digits_Gujarati": 3.2047502047502046,
+    "digits_Gurmukhi": 3.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 3.2047502047502046,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0000162455460129,
+    "nfc_over_original": 1.0000108303640085,
+    "no_zw_over_original": 0.9999729240899786,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0172455378678245,
+    "nfc_over_original": 0.9999472383019778,
+    "no_zw_over_original": 0.9898245296671491,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0456391744809683,
+    "nfc_over_original": 1.0347687902844658,
+    "no_zw_over_original": 0.9997054653305295,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0346541892089487,
+    "nfc_over_original": 1.022111744732011,
+    "no_zw_over_original": 0.9998700264821043,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 49133,
+   "special_entries": 19,
+   "by_script": {
+    "Latin": 40442,
+    "digits/symbols": 3624,
+    "Han": 2015,
+    "partial-UTF-8": 789,
+    "whitespace": 619,
+    "Cyrillic": 559,
+    "Hangul": 472,
+    "Kana": 320,
+    "Arabic": 76,
+    "Greek": 43,
+    "Thai": 38,
+    "Bengali": 33,
+    "Hebrew": 32,
+    "Common/other": 23,
+    "Tamil": 19,
+    "Telugu": 10,
+    "Devanagari": 9,
+    "Armenian": 8,
+    "Malayalam": 2
+   },
+   "indic_share": 0.001485763132721389,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 19,
+   "collide": 19,
+   "share": 1.0,
+   "examples": [
+    "<|endoftext|>",
+    "<fim_prefix>",
+    "<fim_middle>",
+    "<fim_suffix>",
+    "<fim_pad>",
+    "<filename>",
+    "<gh_stars>",
+    "<issue_start>",
+    "<issue_comment>",
+    "<issue_closed>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 183642,
+    "inside_character": 53191,
+    "share": 0.2896450702998225
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 264320,
+    "inside_character": 97822,
+    "share": 0.37008928571428573
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 144969,
+    "inside_character": 17164,
+    "share": 0.11839772641047397
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 122090,
+    "inside_character": 13501,
+    "share": 0.1105823572774183
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 40964,
+    "inside_character": 2,
+    "share": 4.882335709403378e-05
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 187162,
+    "inside_character": 19112,
+    "share": 0.10211474551458095
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 3655983.414036571,
+   "items_bytes_per_second_min": 3538568.0324731055,
+   "items_bytes_per_second_max": 3691494.854844818,
+   "relative_to_reference": 0.6456660623408594,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00032,
+    "10KB": 0.00401,
+    "100KB": 0.03508
+   }
+  }
+ },
+ "OLMoE-1B-7B": {
+  "vocab_size": 50280,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": {
+    "type": "NFC"
+   },
+   "pre_tokenizer": {
+    "type": "ByteLevel",
+    "add_prefix_space": false,
+    "trim_offsets": true,
+    "use_regex": true
+   }
+  },
+  "missing_byte_symbols": [
+   "0xC0",
+   "0xC1",
+   "0xF5",
+   "0xF6",
+   "0xF7",
+   "0xF8",
+   "0xF9",
+   "0xFA",
+   "0xFB",
+   "0xFC",
+   "0xFD",
+   "0xFE",
+   "0xFF"
+  ],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 1136,
+   "lost_by_utf8_lead_byte": {
+    "0xCC": 16,
+    "0xCD": 6,
+    "0xCE": 1,
+    "0xE0": 36,
+    "0xE1": 20,
+    "0xE2": 8,
+    "0xEF": 494,
+    "0xF0": 555
+   },
+   "lost_by_script": {
+    "Han": 1002,
+    "Common/other": 58,
+    "Hebrew": 34,
+    "Greek": 21,
+    "Devanagari": 8,
+    "Gurmukhi": 6,
+    "Bengali": 3,
+    "Oriya": 2,
+    "Latin": 2
+   },
+   "lost_by_category": {
+    "Lo": 1061,
+    "Mn": 31,
+    "So": 13,
+    "Ll": 10,
+    "Lu": 10,
+    "Sk": 3,
+    "Po": 2,
+    "Zs": 2,
+    "Lm": 1,
+    "Ps": 1,
+    "Pe": 1,
+    "Sm": 1
+   },
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": [
+    "U+0300 COMBINING GRAVE ACCENT",
+    "U+1FEF GREEK VARIA",
+    "U+F93F CJK COMPATIBILITY IDEOGRAPH-F93F",
+    "U+F98A CJK COMPATIBILITY IDEOGRAPH-F98A",
+    "U+F9D5 CJK COMPATIBILITY IDEOGRAPH-F9D5",
+    "U+FA2C CJK COMPATIBILITY IDEOGRAPH-FA2C",
+    "U+FA79 CJK COMPATIBILITY IDEOGRAPH-FA79",
+    "U+FAC4 CJK COMPATIBILITY IDEOGRAPH-FAC4",
+    "U+2F806 CJK COMPATIBILITY IDEOGRAPH-2F806",
+    "U+2F851 CJK COMPATIBILITY IDEOGRAPH-2F851",
+    "U+2F89C CJK COMPATIBILITY IDEOGRAPH-2F89C",
+    "U+2F8E7 CJK COMPATIBILITY IDEOGRAPH-2F8E7",
+    "U+2F932 CJK COMPATIBILITY IDEOGRAPH-2F932",
+    "U+2F97D CJK COMPATIBILITY IDEOGRAPH-2F97D",
+    "U+2F9C8 CJK COMPATIBILITY IDEOGRAPH-2F9C8"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 49794,
+   "not_self_encoding": 221,
+   "share": 0.004438285737237418,
+   "examples": [
+    "  ",
+    "\n           ",
+    "         ",
+    "\r\n   ",
+    "                       ",
+    "\n            ",
+    "\n              ",
+    "                                         ",
+    "\n\t   ",
+    "\n\n         ",
+    "\n\n                   ",
+    "                                                    ",
+    "                                                         ",
+    " \n    ",
+    "\n\n              ",
+    "  \n   ",
+    "\n                                          ",
+    "\r\r         ",
+    "            \n ",
+    "\n                                                  "
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 1.9184,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "1": 816,
+     "2": 9184
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.5077372262773723,
+    "scientific": 0.7822685788787483,
+    "thousands_separator": 0.5160462130937099,
+    "years_1900_2030": 0.2652671755725191,
+    "digits_Devanagari": 2.203004466098254,
+    "digits_Bengali": 2.204415372035977,
+    "digits_Gujarati": 2.2047502047502046,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 2.2047502047502046,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 39053,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0072589293079270804
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9999368076488022,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9830104154259472,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9997697682176772,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9998994531367829,
+    "share_identical_ids_nfc_vs_nfd": 1.0
+   }
+  },
+  "composition": {
+   "ordinary_entries": 50278,
+   "special_entries": 2,
+   "by_script": {
+    "Latin": 43835,
+    "digits/symbols": 4359,
+    "partial-UTF-8": 484,
+    "Cyrillic": 385,
+    "whitespace": 338,
+    "Han": 313,
+    "Greek": 202,
+    "Kana": 157,
+    "Arabic": 86,
+    "Hebrew": 28,
+    "Hangul": 25,
+    "Thai": 22,
+    "Devanagari": 18,
+    "Common/other": 17,
+    "Armenian": 4,
+    "Tamil": 2,
+    "Myanmar": 2,
+    "Bengali": 1
+   },
+   "indic_share": 0.00041767771192171524,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 2,
+   "collide": 2,
+   "share": 1.0,
+   "examples": [
+    "<|padding|>",
+    "<|endoftext|>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 157223,
+    "inside_character": 28426,
+    "share": 0.18080051900803318
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 301220,
+    "inside_character": 136263,
+    "share": 0.4523703605338291
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 211805,
+    "inside_character": 109205,
+    "share": 0.5155921720450414
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 178009,
+    "inside_character": 80581,
+    "share": 0.4526793589088192
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 33150,
+    "inside_character": 2,
+    "share": 6.033182503770739e-05
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 259027,
+    "inside_character": 92597,
+    "share": 0.35748010825126336
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 3036857.6335467533,
+   "items_bytes_per_second_min": 2965605.5094291237,
+   "items_bytes_per_second_max": 3048388.0390748126,
+   "relative_to_reference": 0.5368922666767613,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00041,
+    "10KB": 0.00436,
+    "100KB": 0.04223
+   }
+  }
+ },
+ "Krutrim-2": {
+  "vocab_size": 131072,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+     {
+      "type": "Split",
+      "pattern": {
+       "Regex": "[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]*[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]+|[^\\r\\n\\p{L}\\p{N}]?[\\p{Lu}\\p{Lt}\\p{Lm}\\p{Lo}\\p{M}]+[\\p{Ll}\\p{Lm}\\p{Lo}\\p{M}]*|\\p{N}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n/]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+      },
+      "behavior": "Isolated",
+      "invert": false
+     },
+     {
+      "type": "ByteLevel",
+      "add_prefix_space": false,
+      "trim_offsets": true,
+      "use_regex": false
+     }
+    ]
+   }
+  },
+  "missing_byte_symbols": [],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 0,
+   "lost_by_utf8_lead_byte": {},
+   "lost_by_script": {},
+   "lost_by_category": {},
+   "control_round_trips": {
+    "LF": true,
+    "CR": true,
+    "CRLF": true,
+    "TAB": true,
+    "NUL": true
+   },
+   "examples_lost": []
+  },
+  "reachability": {
+   "decodable_entries": 128637,
+   "not_self_encoding": 0,
+   "share": 0.0,
+   "examples": []
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 4.889,
+    "share_single_digit": 1.0,
+    "token_count_distribution": {
+     "2": 10,
+     "3": 90,
+     "4": 900,
+     "5": 9000
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 1.145985401459854,
+    "scientific": 1.1303780964797914,
+    "thousands_separator": 1.0916926462497707,
+    "years_1900_2030": 1.25,
+    "digits_Devanagari": 1.2030044660982542,
+    "digits_Bengali": 1.2044153720359771,
+    "digits_Gujarati": 2.097870597870598,
+    "digits_Gurmukhi": 2.2041649652919557,
+    "digits_Oriya": 3.203252032520325,
+    "digits_Tamil": 2.2046663937781417,
+    "digits_Telugu": 2.2043318348998775,
+    "digits_Kannada": 1.2047502047502048,
+    "digits_Malayalam": 2.205761316872428
+   },
+   "running_text": {
+    "digit_tokens": 71052,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.0
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9997899499111327,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.019092468489969,
+    "nfc_over_original": 0.9999573828828349,
+    "no_zw_over_original": 0.9622838513088782,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 0.9470559406287195,
+    "nfc_over_original": 0.925421830147728,
+    "no_zw_over_original": 0.9989778057830988,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 0.9745835449911542,
+    "nfc_over_original": 0.9475030215978559,
+    "no_zw_over_original": 0.9996671863231096,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 130072,
+   "special_entries": 1000,
+   "by_script": {
+    "Latin": 88285,
+    "Arabic": 9365,
+    "Cyrillic": 7685,
+    "Hangul": 4439,
+    "digits/symbols": 4077,
+    "Han": 3617,
+    "Greek": 1505,
+    "Devanagari": 1502,
+    "Kana": 1440,
+    "partial-UTF-8": 1435,
+    "Armenian": 1089,
+    "Hebrew": 957,
+    "Telugu": 885,
+    "Bengali": 792,
+    "Common/other": 547,
+    "Thai": 544,
+    "Kannada": 532,
+    "Tamil": 514,
+    "Malayalam": 360,
+    "Gujarati": 166,
+    "whitespace": 129,
+    "Gurmukhi": 127,
+    "Myanmar": 80
+   },
+   "indic_share": 0.03750230641490867,
+   "cross_word_entries": 67,
+   "cross_word_by_script": {
+    "digits/symbols": 67
+   }
+  },
+  "special_token_collision": {
+   "special_tokens": 1000,
+   "collide": 1000,
+   "share": 1.0,
+   "examples": [
+    "<unk>",
+    "<s>",
+    "</s>",
+    "[INST]",
+    "[/INST]",
+    "[AVAILABLE_TOOLS]",
+    "[/AVAILABLE_TOOLS]",
+    "[TOOL_RESULTS]",
+    "[/TOOL_RESULTS]",
+    "[TOOL_CALLS]"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 60866,
+    "inside_character": 244,
+    "share": 0.00400880623007919
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 92835,
+    "inside_character": 3854,
+    "share": 0.0415145149997307
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 70391,
+    "inside_character": 3487,
+    "share": 0.04953758292963589
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 56077,
+    "inside_character": 2192,
+    "share": 0.039089109617133584
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 34149,
+    "inside_character": 0,
+    "share": 0.0
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 76782,
+    "inside_character": 1545,
+    "share": 0.02012190357114949
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 5948247.439434176,
+   "items_bytes_per_second_min": 5918904.361140956,
+   "items_bytes_per_second_max": 5981829.8716555545,
+   "relative_to_reference": 1.0527576261424465,
+   "passes_per_timing": 3,
+   "single_string_seconds": {
+    "1KB": 0.00017,
+    "10KB": 0.00162,
+    "100KB": 0.01636
+   }
+  }
+ },
+ "Krutrim-1": {
+  "vocab_size": 70212,
+  "pipeline": {
+   "model": "BPE",
+   "byte_fallback": false,
+   "normalizer": null,
+   "pre_tokenizer": {
+    "type": "ByteLevel",
+    "add_prefix_space": true,
+    "trim_offsets": true,
+    "use_regex": true
+   }
+  },
+  "missing_byte_symbols": [
+   "0x00",
+   "0xC0",
+   "0xC1",
+   "0xF1",
+   "0xF5",
+   "0xF6",
+   "0xF7",
+   "0xF8",
+   "0xF9",
+   "0xFA",
+   "0xFB",
+   "0xFC",
+   "0xFD",
+   "0xFE",
+   "0xFF"
+  ],
+  "unicode_coverage": {
+   "code_points_tested": 287314,
+   "code_points_lost": 287314,
+   "lost_by_utf8_lead_byte": {
+    "0x20": 1,
+    "0x21": 1,
+    "0x22": 1,
+    "0x23": 1,
+    "0x24": 1,
+    "0x25": 1,
+    "0x26": 1,
+    "0x27": 1,
+    "0x28": 1,
+    "0x29": 1,
+    "0x2A": 1,
+    "0x2B": 1,
+    "0x2C": 1,
+    "0x2D": 1,
+    "0x2E": 1,
+    "0x2F": 1,
+    "0x30": 1,
+    "0x31": 1,
+    "0x32": 1,
+    "0x33": 1,
+    "0x34": 1,
+    "0x35": 1,
+    "0x36": 1,
+    "0x37": 1,
+    "0x38": 1,
+    "0x39": 1,
+    "0x3A": 1,
+    "0x3B": 1,
+    "0x3C": 1,
+    "0x3D": 1,
+    "0x3E": 1,
+    "0x3F": 1,
+    "0x40": 1,
+    "0x41": 1,
+    "0x42": 1,
+    "0x43": 1,
+    "0x44": 1,
+    "0x45": 1,
+    "0x46": 1,
+    "0x47": 1,
+    "0x48": 1,
+    "0x49": 1,
+    "0x4A": 1,
+    "0x4B": 1,
+    "0x4C": 1,
+    "0x4D": 1,
+    "0x4E": 1,
+    "0x4F": 1,
+    "0x50": 1,
+    "0x51": 1,
+    "0x52": 1,
+    "0x53": 1,
+    "0x54": 1,
+    "0x55": 1,
+    "0x56": 1,
+    "0x57": 1,
+    "0x58": 1,
+    "0x59": 1,
+    "0x5A": 1,
+    "0x5B": 1,
+    "0x5C": 1,
+    "0x5D": 1,
+    "0x5E": 1,
+    "0x5F": 1,
+    "0x60": 1,
+    "0x61": 1,
+    "0x62": 1,
+    "0x63": 1,
+    "0x64": 1,
+    "0x65": 1,
+    "0x66": 1,
+    "0x67": 1,
+    "0x68": 1,
+    "0x69": 1,
+    "0x6A": 1,
+    "0x6B": 1,
+    "0x6C": 1,
+    "0x6D": 1,
+    "0x6E": 1,
+    "0x6F": 1,
+    "0x70": 1,
+    "0x71": 1,
+    "0x72": 1,
+    "0x73": 1,
+    "0x74": 1,
+    "0x75": 1,
+    "0x76": 1,
+    "0x77": 1,
+    "0x78": 1,
+    "0x79": 1,
+    "0x7A": 1,
+    "0x7B": 1,
+    "0x7C": 1,
+    "0x7D": 1,
+    "0x7E": 1,
+    "0x7F": 1,
+    "0xC2": 64,
+    "0xC3": 64,
+    "0xC4": 64,
+    "0xC5": 64,
+    "0xC6": 64,
+    "0xC7": 64,
+    "0xC8": 64,
+    "0xC9": 64,
+    "0xCA": 64,
+    "0xCB": 64,
+    "0xCC": 64,
+    "0xCD": 62,
+    "0xCE": 57,
+    "0xCF": 64,
+    "0xD0": 64,
+    "0xD1": 64,
+    "0xD2": 64,
+    "0xD3": 64,
+    "0xD4": 63,
+    "0xD5": 62,
+    "0xD6": 61,
+    "0xD7": 41,
+    "0xD8": 64,
+    "0xD9": 64,
+    "0xDA": 64,
+    "0xDB": 64,
+    "0xDC": 63,
+    "0xDD": 62,
+    "0xDE": 50,
+    "0xDF": 62,
+    "0xE0": 1577,
+    "0xE1": 3787,
+    "0xE2": 3882,
+    "0xE3": 4074,
+    "0xE4": 4096,
+    "0xE5": 4096,
+    "0xE6": 4096,
+    "0xE7": 4096,
+    "0xE8": 4096,
+    "0xE9": 4096,
+    "0xEA": 3900,
+    "0xEB": 4096,
+    "0xEC": 4096,
+    "0xED": 2028,
+    "0xEE": 4096,
+    "0xEF": 3936,
+    "0xF0": 93902,
+    "0xF3": 65871,
+    "0xF4": 65534
+   },
+   "lost_by_script": {
+    "Common/other": 170039,
+    "Han": 99030,
+    "Hangul": 11739,
+    "Latin": 1481,
+    "Arabic": 1368,
+    "Greek": 518,
+    "Cyrillic": 506,
+    "Hiragana": 381,
+    "Katakana": 321,
+    "Myanmar": 223,
+    "Devanagari": 164,
+    "Hebrew": 134,
+    "Tamil": 123,
+    "Malayalam": 118,
+    "Sinhala": 111,
+    "Telugu": 100,
+    "Armenian": 96,
+    "Bengali": 96,
+    "Gujarati": 91,
+    "Oriya": 91,
+    "Kannada": 91,
+    "Syriac": 88,
+    "Thai": 86,
+    "Gurmukhi": 80,
+    "Meetei_Mayek": 79,
+    "Nko": 62,
+    "Thaana": 50,
+    "Ol_Chiki": 48
+   },
+   "lost_by_category": {
+    "Co": 137468,
+    "Lo": 132234,
+    "So": 6639,
+    "Ll": 2233,
+    "Mn": 1985,
+    "Lu": 1831,
+    "Sm": 948,
+    "No": 915,
+    "Nd": 680,
+    "Po": 628,
+    "Mc": 452,
+    "Lm": 397,
+    "Nl": 236,
+    "Cf": 170,
+    "Sk": 125,
+    "Ps": 79,
+    "Pe": 77,
+    "Sc": 63,
+    "Cc": 33,
+    "Lt": 31,
+    "Pd": 26,
+    "Zs": 17,
+    "Me": 13,
+    "Pi": 12,
+    "Pc": 10,
+    "Pf": 10,
+    "Zl": 1,
+    "Zp": 1
+   },
+   "control_round_trips": {
+    "LF": false,
+    "CR": false,
+    "CRLF": false,
+    "TAB": false,
+    "NUL": false
+   },
+   "examples_lost": [
+    "U+0020 SPACE",
+    "U+4F23 CJK UNIFIED IDEOGRAPH-4F23",
+    "U+99F5 CJK UNIFIED IDEOGRAPH-99F5",
+    "U+ED9F ?",
+    "U+185F6 ?",
+    "U+228F7 CJK UNIFIED IDEOGRAPH-228F7",
+    "U+273C9 CJK UNIFIED IDEOGRAPH-273C9",
+    "U+2BEC3 CJK UNIFIED IDEOGRAPH-2BEC3",
+    "U+3193B CJK UNIFIED IDEOGRAPH-3193B",
+    "U+F3F0C ?",
+    "U+F89DE ?",
+    "U+FD4B0 ?",
+    "U+101F84 ?",
+    "U+106A56 ?",
+    "U+10B528 ?"
+   ]
+  },
+  "reachability": {
+   "decodable_entries": 68618,
+   "not_self_encoding": 30112,
+   "share": 0.43883529103150776,
+   "examples": [
+    "!",
+    "िः",
+    "றங",
+    "ify",
+    "ਆਚ",
+    "'-",
+    "ळख",
+    "azine",
+    "చడమ",
+    "roph",
+    "এসব",
+    "پوری",
+    "শহর",
+    "ిః,",
+    "ಬರಗ",
+    "INGS",
+    "നർമ",
+    "ಲವಷ",
+    "ஒய",
+    "ரமக"
+   ]
+  },
+  "numbers": {
+   "integers_0_9999": {
+    "mean_tokens": 1.9327,
+    "share_single_digit": 0.001,
+    "token_count_distribution": {
+     "1": 955,
+     "2": 8763,
+     "3": 282
+    }
+   },
+   "tokens_per_char": {
+    "decimal": 0.5716788321167883,
+    "scientific": 0.7822685788787483,
+    "thousands_separator": 0.5934348065285164,
+    "years_1900_2030": 0.25572519083969464,
+    "digits_Devanagari": 0.6682907023954527,
+    "digits_Bengali": 0.6905151267375307,
+    "digits_Gujarati": 0.5888615888615889,
+    "digits_Gurmukhi": 0.6908942425479788,
+    "digits_Oriya": 0.7288617886178862,
+    "digits_Tamil": 1.7945149406467458,
+    "digits_Telugu": 0.9542296689824274,
+    "digits_Kannada": 0.8595413595413596,
+    "digits_Malayalam": 1.954320987654321
+   },
+   "running_text": {
+    "digit_tokens": 39273,
+    "share_fused_with_non_digit": 0.0,
+    "numbers": 36369,
+    "share_context_dependent": 0.015507712612389672
+   }
+  },
+  "normalisation": {
+   "in22/hin_Deva": {
+    "items": 1024,
+    "changed_by_nfd": 2,
+    "contains_zw": 5,
+    "nfd_over_original": 1.0,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 1.0,
+    "share_identical_ids_nfc_vs_nfd": 0.9990234375
+   },
+   "in22/mal_Mlym": {
+    "items": 1024,
+    "changed_by_nfd": 810,
+    "contains_zw": 621,
+    "nfd_over_original": 1.0001415628539072,
+    "nfc_over_original": 1.0,
+    "no_zw_over_original": 0.9998882398521786,
+    "share_identical_ids_nfc_vs_nfd": 0.2080078125
+   },
+   "in22/ben_Beng": {
+    "items": 1024,
+    "changed_by_nfd": 969,
+    "contains_zw": 33,
+    "nfd_over_original": 1.0108307680685917,
+    "nfc_over_original": 1.0108024399916904,
+    "no_zw_over_original": 0.9999905573076996,
+    "share_identical_ids_nfc_vs_nfd": 0.2861328125
+   },
+   "flores/ben_Beng": {
+    "items": 1012,
+    "changed_by_nfd": 872,
+    "contains_zw": 10,
+    "nfd_over_original": 1.0062321130620229,
+    "nfc_over_original": 1.0060442656824937,
+    "no_zw_over_original": 0.9999337009248721,
+    "share_identical_ids_nfc_vs_nfd": 0.2776679841897233
+   }
+  },
+  "composition": {
+   "ordinary_entries": 69995,
+   "special_entries": 217,
+   "by_script": {
+    "Latin": 19015,
+    "digits/symbols": 7820,
+    "Arabic": 7285,
+    "Devanagari": 6412,
+    "Bengali": 4795,
+    "Kannada": 4526,
+    "Malayalam": 4255,
+    "Gujarati": 4187,
+    "Tamil": 2992,
+    "Gurmukhi": 2969,
+    "Telugu": 2524,
+    "Oriya": 1597,
+    "partial-UTF-8": 1377,
+    "whitespace": 61,
+    "Sinhala": 56,
+    "Cyrillic": 48,
+    "Greek": 19,
+    "Common/other": 17,
+    "Myanmar": 14,
+    "Syriac": 12,
+    "Han": 11,
+    "Hebrew": 2,
+    "Thai": 1
+   },
+   "indic_share": 0.4894206729052075,
+   "cross_word_entries": 0,
+   "cross_word_by_script": {}
+  },
+  "special_token_collision": {
+   "special_tokens": 217,
+   "collide": 217,
+   "share": 1.0,
+   "examples": [
+    "<unk>",
+    "<s>",
+    "</s>",
+    "<pad>",
+    "<mask>",
+    "<unused0>",
+    "<unused1>",
+    "<unused2>",
+    "<unused3>",
+    "<unused4>"
+   ]
+  },
+  "utf_8_boundaries": {
+   "in22/hin_Deva": {
+    "internal_boundaries": 104576,
+    "inside_character": 74325,
+    "share": 0.7107271266829865
+   },
+   "in22/mal_Mlym": {
+    "internal_boundaries": 133192,
+    "inside_character": 116202,
+    "share": 0.8724397861733437
+   },
+   "in22/ben_Beng": {
+    "internal_boundaries": 104878,
+    "inside_character": 82373,
+    "share": 0.7854173420545777
+   },
+   "flores/ben_Beng": {
+    "internal_boundaries": 89487,
+    "inside_character": 70018,
+    "share": 0.782437672511091
+   },
+   "in22/eng_Latn": {
+    "internal_boundaries": 34817,
+    "inside_character": 971,
+    "share": 0.027888675072522042
+   },
+   "in22/tam_Taml": {
+    "internal_boundaries": 137334,
+    "inside_character": 117458,
+    "share": 0.8552725472206446
+   }
+  },
+  "throughput": {
+   "items_bytes_per_second": 3461682.8268138575,
+   "items_bytes_per_second_min": 3389329.26191615,
+   "items_bytes_per_second_max": 3504261.286392162,
+   "relative_to_reference": 0.6117201946846,
+   "passes_per_timing": 2,
+   "single_string_seconds": {
+    "1KB": 0.00032,
+    "10KB": 0.00371,
+    "100KB": 0.03505
+   }
+  }
+ }
+}

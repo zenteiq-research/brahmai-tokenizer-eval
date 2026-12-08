@@ -305,6 +305,10 @@ tokenizers to probe, optional named `[groups]`, and every tokenizer with a pin:
 anything is counted. It refuses to run from a checkout with uncommitted changes (`--allow-dirty`
 overrides, for development).
 
+**Published results.** [`benchmark_results/dhir-report/`](benchmark_results/dhir-report/) holds the
+manifest and complete results behind the tokenizer comparison of the Dhir technical report (25
+tokenizers, 184 corpora), with the commands to reproduce and check them.
+
 **Provenance.** Every `run.json` and `probes.run.json` records the suite's git commit and whether the
 tree was dirty, the versions of the packages that can change a count (`tokenizers`, `tiktoken`,
 `transformers`, `sentencepiece`, `huggingface_hub`, `numpy`, `pandas`, `pyarrow`, `regex`), Python and

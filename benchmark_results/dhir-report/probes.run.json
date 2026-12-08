@@ -1,0 +1,292 @@
+{
+ "suite_version": "1.0.0",
+ "suite_commit": "c7010ad516229ddbe139998bcf256b1088d9014c",
+ "suite_dirty": false,
+ "utc": "2026-12-08T06:49:25+00:00",
+ "python": "3.13.5",
+ "platform": "Linux-6.12.118+deb13-cloud-amd64-x86_64-with-glibc2.41",
+ "packages": {
+  "tokenizers": "0.23.3",
+  "tiktoken": "0.14.0",
+  "transformers": "5.20.1",
+  "sentencepiece": "0.2.2",
+  "huggingface_hub": "2.2.0",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "pyarrow": "26.0.0",
+  "regex": "2026.9.29"
+ },
+ "argv": [
+  "./brahmai_tokenizer_eval/__main__.py",
+  "--offline",
+  "reproduce",
+  "benchmark_results/dhir-report/manifest.toml",
+  "--out",
+  "results/dhir-report"
+ ],
+ "suite_commit_at_end": "c7010ad516229ddbe139998bcf256b1088d9014c",
+ "suite_dirty_at_end": false,
+ "suite_changed_during_run": false,
+ "manifest": {
+  "name": "dhir-report",
+  "sha256": "41e32f178bf5c50ade21c69c81979d07c71a691ecebbf6b70c4aa5216132d893",
+  "path": "./benchmark_results/dhir-report/manifest.toml"
+ },
+ "tokenizers": [
+  "Dhir-131k",
+  "OLMo-2",
+  "SmolLM2",
+  "LFM2.5",
+  "Llama-3.2",
+  "Sarvam-1",
+  "Sarvam-M",
+  "Gemma-3",
+  "Qwen3",
+  "Qwen3.5",
+  "Evon-v3.3",
+  "Sarvam-30B",
+  "Gemma-4",
+  "BLOOM",
+  "BrahmicTok-131K",
+  "Mistral-Nemo",
+  "o200k",
+  "Param-1-2.9B",
+  "Param-1-5B",
+  "Param-2-17B-A2.4B",
+  "LFM2.5-8B-A1B",
+  "Granite-3.1-MoE",
+  "OLMoE-1B-7B",
+  "Krutrim-2",
+  "Krutrim-1"
+ ],
+ "throughput": {
+  "reference": "Dhir-131k",
+  "rounds": 7,
+  "bytes_per_pass": 571132,
+  "min_seconds": 0.25,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz"
+ },
+ "tokenizer_sources": {
+  "Dhir-131k": {
+   "repo": "zenteiq-ai/Dhir-2B",
+   "revision": "7cbe444cd1e45e25197cfa0f683b2cb575858169",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "77d9ae5333ade7988da11a2378dba673f5c225b1d3b297c7109abe42851bf8d9",
+   "spec": "hf:zenteiq-ai/Dhir-2B@7cbe444cd1e45e25197cfa0f683b2cb575858169",
+   "vocab_fingerprint": "9105416847078bec10a8fe6f19b7c5432c861e38fb25dd6cbb77a2f2d05021bf"
+  },
+  "OLMo-2": {
+   "repo": "allenai/OLMo-2-0425-1B",
+   "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+   "spec": "hf:allenai/OLMo-2-0425-1B@a1847dff35000b4271fa70afc5db10fd29fedbdf",
+   "vocab_fingerprint": "2f3c015ee8742712a402874d88560643d1071060e12647737928c6c1f80f2710"
+  },
+  "SmolLM2": {
+   "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+   "revision": "31b70e2e869a7173562077fd711b654946d38674",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+   "spec": "hf:HuggingFaceTB/SmolLM2-1.7B-Instruct@31b70e2e869a7173562077fd711b654946d38674",
+   "vocab_fingerprint": "237d1306abb0368286e27fd585218becf1989da4858ce91626d1579d2bd262bb"
+  },
+  "LFM2.5": {
+   "repo": "LiquidAI/LFM2.5-2.6B",
+   "revision": "654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "695be7802a0e4b8a81048f0ff5ebb7fc811a0ba5a6be63dbb24deb5a81096f41",
+   "spec": "hf:LiquidAI/LFM2.5-2.6B@654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
+   "vocab_fingerprint": "1d7f30e944874360ff124b041635aa498dbe6f0370fa3f03ac5bf088234cb32e"
+  },
+  "Llama-3.2": {
+   "repo": "meta-llama/Llama-3.2-1B",
+   "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+   "spec": "hf:meta-llama/Llama-3.2-1B@4e20de362430cd3b72f300e6b0f18e50e7166e08",
+   "vocab_fingerprint": "824011d43fbcbf65994297f95bebd2cc82c4a2745942cbecae3d98b7f871fa64"
+  },
+  "Sarvam-1": {
+   "repo": "sarvamai/sarvam-1",
+   "revision": "e9607337286ddf496d4a2562b194e489dcf3feea",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "bb5115a36ddb956a4ee0fd534e9870dd69157835622aec9c53062896f883c072",
+   "spec": "hf:sarvamai/sarvam-1@e9607337286ddf496d4a2562b194e489dcf3feea",
+   "vocab_fingerprint": "72e5ad0c2d3a65d199ffea57f14c01cb24bffb81d4600ecb68d6818613eb9baa"
+  },
+  "Sarvam-M": {
+   "repo": "sarvamai/sarvam-m",
+   "revision": "01534a53c46f2788e392dbb3d994e0fa8f04d3fd",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "86150969e5647911369bbf28086fdad5fa5134f887e1a03a4e94030ad8e5468a",
+   "spec": "hf:sarvamai/sarvam-m@01534a53c46f2788e392dbb3d994e0fa8f04d3fd",
+   "vocab_fingerprint": "145177ebf4558ce397d8fc0e9520e02b066ebbd89b2d8c1bffb9ba2910b108dd"
+  },
+  "Gemma-3": {
+   "repo": "google/gemma-3-1b-pt",
+   "revision": "fcf18a2a879aab110ca39f8bffbccd5d49d8eb29",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+   "spec": "hf:google/gemma-3-1b-pt@fcf18a2a879aab110ca39f8bffbccd5d49d8eb29",
+   "vocab_fingerprint": "4bfd64244501d16b30e248bf643b260f2279518e58f7208a74718f20290892f1"
+  },
+  "Qwen3": {
+   "repo": "Qwen/Qwen3-1.7B",
+   "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+   "spec": "hf:Qwen/Qwen3-1.7B@70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+   "vocab_fingerprint": "f1de52fccaa66db1dc80afb3baf3c1e426b20bd3f41775b8b623dc5c4ba1c940"
+  },
+  "Qwen3.5": {
+   "repo": "Qwen/Qwen3.5-2B",
+   "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+   "spec": "hf:Qwen/Qwen3.5-2B@15852e8c16360a2fea060d615a32b45270f8a8fc",
+   "vocab_fingerprint": "d726ddd0868bb2ae92598665c6913286723f06e17834e1545ca667adce3c365f"
+  },
+  "Evon-v3.3": {
+   "repo": "gnani/gnani-evon-v3.3-30B-A3B",
+   "revision": "fb9ddb6b58f2d235684388a9260671fca5ebccaf",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "aad950fc394568e17f04900e65553dceacecbd2c1725977bf0b5f98ed7e14d2d",
+   "spec": "hf:gnani/gnani-evon-v3.3-30B-A3B@fb9ddb6b58f2d235684388a9260671fca5ebccaf",
+   "vocab_fingerprint": "11725add5d683301fab3b050a02b99c9aa11ac484dad7cdb00e1a46d56a099f5"
+  },
+  "Sarvam-30B": {
+   "repo": "sarvamai/sarvam-30b",
+   "revision": "071ae95e933605ca1104a6b4524a36a98488efa4",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "a574ceaaff7c7a8f091179c53fd17ae33567089c099d4ff37d4cb3bc1a87e80e",
+   "spec": "hf:sarvamai/sarvam-30b@071ae95e933605ca1104a6b4524a36a98488efa4",
+   "vocab_fingerprint": "aca31dc672f70a10c13256f4226cf525633a442b4ae327b9d6a3ecc0c1905e81"
+  },
+  "Gemma-4": {
+   "repo": "google/gemma-4-E4B-it",
+   "revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+   "spec": "hf:google/gemma-4-E4B-it@ee0ef6023621cff504d758262d4e04895a5af4a2",
+   "vocab_fingerprint": "fd6cb7e456ef4eb4c19a759a452069d128a7a0e0509b93a736fe54381a12060b"
+  },
+  "BLOOM": {
+   "repo": "bigscience/bloom",
+   "revision": "7f10a99ce7c08f03c7719a586cb2cbda1433ac05",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "3fa39cd4b1500feb205bcce3b9703a4373414cafe4970e0657b413f7ddd2a9d3",
+   "spec": "hf:bigscience/bloom@7f10a99ce7c08f03c7719a586cb2cbda1433ac05",
+   "vocab_fingerprint": "2d8a5753c93432a7c5d2588f1dc7175c001a7de870cd5ada0dc144e18353722d"
+  },
+  "BrahmicTok-131K": {
+   "repo": "theschoolofai/BrahmicTokenizer-131K",
+   "revision": "93df154cbc9dbf038a222c010d9b43906a8a72c3",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "01d968a7970b029c071b29f060abf6104b66168dedf2ff3b1a0290a545739fff",
+   "spec": "hf:theschoolofai/BrahmicTokenizer-131K@93df154cbc9dbf038a222c010d9b43906a8a72c3",
+   "vocab_fingerprint": "ccec675697bc0f6299e24c774d6add3dfab136ee25095e6e552ad1c474a93eb6"
+  },
+  "Mistral-Nemo": {
+   "repo": "mistralai/Mistral-Nemo-Base-2407",
+   "revision": "a4477a2f977929a969745b69bbd62e03043551a5",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "e11c71726323d33da7b8d6f6f269f1988931c0a52b7122bcdd8c05042974e0db",
+   "spec": "hf:mistralai/Mistral-Nemo-Base-2407@a4477a2f977929a969745b69bbd62e03043551a5",
+   "vocab_fingerprint": "455d7087e95a29823dac0d41ff9acd2130ebf9d76854ef2019f2dac4723ab3c7"
+  },
+  "o200k": {
+   "encoding": "o200k_base",
+   "spec": "tiktoken:o200k_base",
+   "vocab_fingerprint": "4d026417556f37ab5352db3e9bd76a9c77be743c2b87c3e88f23abe76d3b1f4c"
+  },
+  "Param-1-2.9B": {
+   "repo": "bharatgenai/Param-1-2.9B-Instruct",
+   "revision": "f9b32a727458727ff515fea5d82df00ae9b7ad56",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "08ab3607c8b417b8273334a977047ec5f0888b71a12af9e41fddcb11558bf575",
+   "spec": "hf:bharatgenai/Param-1-2.9B-Instruct@f9b32a727458727ff515fea5d82df00ae9b7ad56",
+   "vocab_fingerprint": "753ea9b719af2794e307171740b5d86834cf7e013eaea02865a21a81fae4f6bc"
+  },
+  "Param-1-5B": {
+   "repo": "bharatgenai/Param-1-5B",
+   "revision": "d18442936c6b2f48dab3ff5d61d607d008fc4919",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "83d0648daa0467fb02ddef7ff25460321dab2fbb20c280ae0bc1ea8052f7df90",
+   "spec": "hf:bharatgenai/Param-1-5B@d18442936c6b2f48dab3ff5d61d607d008fc4919",
+   "vocab_fingerprint": "753ea9b719af2794e307171740b5d86834cf7e013eaea02865a21a81fae4f6bc"
+  },
+  "Param-2-17B-A2.4B": {
+   "repo": "bharatgenai/Param2-17B-A2.4B-Thinking",
+   "revision": "86fd8f7bb96a404aaab589cb56831f575bbb92b5",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "3451f6a12e9d1e258c44b41d49dba0b07f508ccab4f0a1bb0ea89412f29e2063",
+   "spec": "hf:bharatgenai/Param2-17B-A2.4B-Thinking@86fd8f7bb96a404aaab589cb56831f575bbb92b5",
+   "vocab_fingerprint": "6ffb9a8c4ac4948beb3120b8e1b78439f2ff4fcfc4974ec46556ecff8764ee2c"
+  },
+  "LFM2.5-8B-A1B": {
+   "repo": "LiquidAI/LFM2.5-8B-A1B",
+   "revision": "5dd22602c2e9f6a097b1de4c4efe0658b605015c",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "695be7802a0e4b8a81048f0ff5ebb7fc811a0ba5a6be63dbb24deb5a81096f41",
+   "spec": "hf:LiquidAI/LFM2.5-8B-A1B@5dd22602c2e9f6a097b1de4c4efe0658b605015c",
+   "vocab_fingerprint": "1d7f30e944874360ff124b041635aa498dbe6f0370fa3f03ac5bf088234cb32e"
+  },
+  "Granite-3.1-MoE": {
+   "repo": "ibm-granite/granite-3.1-3b-a800m-base",
+   "revision": "d4dd87aa3a6c201bc374851d7d7ff4cf39a0b82a",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "d3b4df07a0ce3940b15c77e2ea17ab5627ca0c4bf982d2eb37966aea0a81c918",
+   "spec": "hf:ibm-granite/granite-3.1-3b-a800m-base@d4dd87aa3a6c201bc374851d7d7ff4cf39a0b82a",
+   "vocab_fingerprint": "1d28d96d79f25f7c88bdfef79ab43997316cd2d80097edc7af36ed43e8089a00"
+  },
+  "OLMoE-1B-7B": {
+   "repo": "allenai/OLMoE-1B-7B-0125",
+   "revision": "9b0c1aa87e34a20052389dce1f0cf01da783f654",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "ff3f2a2fc3b88f6f8504650e2ebb8e018bc4206a90eb41f1a9ff351e02e44ff9",
+   "spec": "hf:allenai/OLMoE-1B-7B-0125@9b0c1aa87e34a20052389dce1f0cf01da783f654",
+   "vocab_fingerprint": "ba9a1f6500a90731d0bc8ffc52a8a97a8d4c3be10d7f3939290a4d1ee6c95c47"
+  },
+  "Krutrim-2": {
+   "repo": "krutrim-ai-labs/Krutrim-2-instruct",
+   "revision": "b2f4411404153b4afe4b8c721bd5ca5dc3481b89",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "b0240ce510f08e6c2041724e9043e33be9d251d1e4a4d94eb68cd47b954b61d2",
+   "spec": "hf:krutrim-ai-labs/Krutrim-2-instruct@b2f4411404153b4afe4b8c721bd5ca5dc3481b89",
+   "vocab_fingerprint": "455d7087e95a29823dac0d41ff9acd2130ebf9d76854ef2019f2dac4723ab3c7"
+  },
+  "Krutrim-1": {
+   "repo": "krutrim-ai-labs/Krutrim-1-instruct",
+   "revision": "ef1e55353589e1b53f3c79b9526666ac8901df11",
+   "file": "tokenizer.json",
+   "offline_cache": true,
+   "tokenizer_json_sha256": "8507dfcc8d7fd39d93b03819a884fa6510175d9e4795e8084ce8cee9b4d890f6",
+   "spec": "hf:krutrim-ai-labs/Krutrim-1-instruct@ef1e55353589e1b53f3c79b9526666ac8901df11",
+   "vocab_fingerprint": "5b96db2817d96e5ba24ff4734925e97dbc4c6151602c59ad3be3d8111a08b1e1"
+  }
+ }
+}

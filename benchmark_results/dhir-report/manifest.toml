@@ -1,0 +1,177 @@
+# Tokenizers and corpora of the Dhir technical report benchmark (BrahmAI Tokenizer Eval).
+# Run from a checkout of this repository:
+#   bte reproduce benchmark_results/dhir-report/manifest.toml --out results/dhir-report
+# Hub tokenizers are pinned to a commit and the SHA-256 of the tokenizer.json loaded;
+# tiktoken by vocabulary fingerprint. Dhir-131k is the tokenizer released with
+# zenteiq-ai/Dhir-2B and zenteiq-ai/Dhir-5B-A1.7B.
+
+[run]
+name = "dhir-report"
+suite = "full"
+reference = "Dhir-131k"
+probes = "all"
+
+[[tokenizer]]
+name = "Dhir-131k"
+hub = "zenteiq-ai/Dhir-2B"
+revision = "7cbe444cd1e45e25197cfa0f683b2cb575858169"
+sha256 = "77d9ae5333ade7988da11a2378dba673f5c225b1d3b297c7109abe42851bf8d9"
+
+[[tokenizer]]
+name = "OLMo-2"
+hub = "allenai/OLMo-2-0425-1B"
+revision = "a1847dff35000b4271fa70afc5db10fd29fedbdf"
+sha256 = "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca"
+
+[[tokenizer]]
+name = "SmolLM2"
+hub = "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+revision = "31b70e2e869a7173562077fd711b654946d38674"
+sha256 = "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+
+[[tokenizer]]
+name = "LFM2.5"
+hub = "LiquidAI/LFM2.5-2.6B"
+revision = "654f9463ce32b05d0429d76fe1f580b27d4c1ac0"
+sha256 = "695be7802a0e4b8a81048f0ff5ebb7fc811a0ba5a6be63dbb24deb5a81096f41"
+
+[[tokenizer]]
+name = "Llama-3.2"
+hub = "meta-llama/Llama-3.2-1B"
+revision = "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+sha256 = "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4"
+
+[[tokenizer]]
+name = "Sarvam-1"
+hub = "sarvamai/sarvam-1"
+revision = "e9607337286ddf496d4a2562b194e489dcf3feea"
+sha256 = "bb5115a36ddb956a4ee0fd534e9870dd69157835622aec9c53062896f883c072"
+
+[[tokenizer]]
+name = "Sarvam-M"
+hub = "sarvamai/sarvam-m"
+revision = "01534a53c46f2788e392dbb3d994e0fa8f04d3fd"
+sha256 = "86150969e5647911369bbf28086fdad5fa5134f887e1a03a4e94030ad8e5468a"
+
+[[tokenizer]]
+name = "Gemma-3"
+hub = "google/gemma-3-1b-pt"
+revision = "fcf18a2a879aab110ca39f8bffbccd5d49d8eb29"
+sha256 = "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c"
+
+[[tokenizer]]
+name = "Qwen3"
+hub = "Qwen/Qwen3-1.7B"
+revision = "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+sha256 = "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+
+[[tokenizer]]
+name = "Qwen3.5"
+hub = "Qwen/Qwen3.5-2B"
+revision = "15852e8c16360a2fea060d615a32b45270f8a8fc"
+sha256 = "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+
+[[tokenizer]]
+name = "Evon-v3.3"
+hub = "gnani/gnani-evon-v3.3-30B-A3B"
+revision = "fb9ddb6b58f2d235684388a9260671fca5ebccaf"
+sha256 = "aad950fc394568e17f04900e65553dceacecbd2c1725977bf0b5f98ed7e14d2d"
+
+[[tokenizer]]
+name = "Sarvam-30B"
+hub = "sarvamai/sarvam-30b"
+revision = "071ae95e933605ca1104a6b4524a36a98488efa4"
+sha256 = "a574ceaaff7c7a8f091179c53fd17ae33567089c099d4ff37d4cb3bc1a87e80e"
+
+[[tokenizer]]
+name = "Gemma-4"
+hub = "google/gemma-4-E4B-it"
+revision = "ee0ef6023621cff504d758262d4e04895a5af4a2"
+sha256 = "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+
+[[tokenizer]]
+name = "BLOOM"
+hub = "bigscience/bloom"
+revision = "7f10a99ce7c08f03c7719a586cb2cbda1433ac05"
+sha256 = "3fa39cd4b1500feb205bcce3b9703a4373414cafe4970e0657b413f7ddd2a9d3"
+
+[[tokenizer]]
+name = "BrahmicTok-131K"
+hub = "theschoolofai/BrahmicTokenizer-131K"
+revision = "93df154cbc9dbf038a222c010d9b43906a8a72c3"
+sha256 = "01d968a7970b029c071b29f060abf6104b66168dedf2ff3b1a0290a545739fff"
+
+[[tokenizer]]
+name = "Mistral-Nemo"
+hub = "mistralai/Mistral-Nemo-Base-2407"
+revision = "a4477a2f977929a969745b69bbd62e03043551a5"
+sha256 = "e11c71726323d33da7b8d6f6f269f1988931c0a52b7122bcdd8c05042974e0db"
+
+[[tokenizer]]
+name = "o200k"
+tiktoken = "o200k_base"
+fingerprint = "4d026417556f37ab5352db3e9bd76a9c77be743c2b87c3e88f23abe76d3b1f4c"
+
+[[tokenizer]]
+name = "Param-1-2.9B"
+hub = "bharatgenai/Param-1-2.9B-Instruct"
+revision = "f9b32a727458727ff515fea5d82df00ae9b7ad56"
+sha256 = "08ab3607c8b417b8273334a977047ec5f0888b71a12af9e41fddcb11558bf575"
+
+[[tokenizer]]
+name = "Param-1-5B"
+hub = "bharatgenai/Param-1-5B"
+revision = "d18442936c6b2f48dab3ff5d61d607d008fc4919"
+sha256 = "83d0648daa0467fb02ddef7ff25460321dab2fbb20c280ae0bc1ea8052f7df90"
+
+[[tokenizer]]
+name = "Param-2-17B-A2.4B"
+hub = "bharatgenai/Param2-17B-A2.4B-Thinking"
+revision = "86fd8f7bb96a404aaab589cb56831f575bbb92b5"
+sha256 = "3451f6a12e9d1e258c44b41d49dba0b07f508ccab4f0a1bb0ea89412f29e2063"
+
+[[tokenizer]]
+name = "LFM2.5-8B-A1B"
+hub = "LiquidAI/LFM2.5-8B-A1B"
+revision = "5dd22602c2e9f6a097b1de4c4efe0658b605015c"
+sha256 = "695be7802a0e4b8a81048f0ff5ebb7fc811a0ba5a6be63dbb24deb5a81096f41"
+
+[[tokenizer]]
+name = "Granite-3.1-MoE"
+hub = "ibm-granite/granite-3.1-3b-a800m-base"
+revision = "d4dd87aa3a6c201bc374851d7d7ff4cf39a0b82a"
+sha256 = "d3b4df07a0ce3940b15c77e2ea17ab5627ca0c4bf982d2eb37966aea0a81c918"
+
+[[tokenizer]]
+name = "OLMoE-1B-7B"
+hub = "allenai/OLMoE-1B-7B-0125"
+revision = "9b0c1aa87e34a20052389dce1f0cf01da783f654"
+sha256 = "ff3f2a2fc3b88f6f8504650e2ebb8e018bc4206a90eb41f1a9ff351e02e44ff9"
+
+[[tokenizer]]
+name = "Krutrim-2"
+hub = "krutrim-ai-labs/Krutrim-2-instruct"
+revision = "b2f4411404153b4afe4b8c721bd5ca5dc3481b89"
+sha256 = "b0240ce510f08e6c2041724e9043e33be9d251d1e4a4d94eb68cd47b954b61d2"
+
+[[tokenizer]]
+name = "Krutrim-1"
+hub = "krutrim-ai-labs/Krutrim-1-instruct"
+revision = "ef1e55353589e1b53f3c79b9526666ac8901df11"
+sha256 = "8507dfcc8d7fd39d93b03819a884fa6510175d9e4795e8084ce8cee9b4d890f6"
+
+# Corpus groups of the report (Table 3 columns); the toolkit writes pooled and
+# geometric-mean ratios against Dhir-131k for each to tables/groups_vs_Dhir-131k.
+[groups]
+"English" = ["in22/eng_Latn", "flores/eng_Latn"]
+"Sci. prose" = ["science/PubMed-abstracts", "science/arXiv-math-abstracts", "science/arXiv-physics-abstracts", "science/arXiv-cs-abstracts", "science/arXiv-qbio-stat-abstracts"]
+"LaTeX source" = ["latex/arXiv-math-source", "latex/arXiv-physics-source", "latex/arXiv-cs-source", "latex/arXiv-qbio-stat-source"]
+"Formulas" = ["latex/Wikipedia-formulas"]
+"MATH" = ["math/MATH-test"]
+"GSM8K" = ["math/GSM8K-test"]
+"Code" = ["code/Python", "code/C++", "code/C", "code/Java", "code/JavaScript", "code/Rust", "code/Go", "code/COBOL", "code/Fortran"]
+"Indic-12" = ["in22/ben_Beng", "in22/guj_Gujr", "in22/hin_Deva", "in22/kan_Knda", "in22/mal_Mlym", "in22/mar_Deva", "in22/npi_Deva", "in22/ory_Orya", "in22/pan_Guru", "in22/tam_Taml", "in22/tel_Telu", "in22/urd_Arab"]
+"Indic-10" = ["in22/asm_Beng", "in22/brx_Deva", "in22/doi_Deva", "in22/gom_Deva", "in22/kas_Arab", "in22/mai_Deva", "in22/mni_Mtei", "in22/san_Deva", "in22/sat_Olck", "in22/snd_Deva"]
+"Foreign" = ["flores/deu_Latn", "flores/fra_Latn", "flores/rus_Cyrl", "flores/zho_Hans", "flores/jpn_Jpan", "flores/kor_Hang"]
+"Neighbour" = ["flores/pbt_Arab", "flores/prs_Arab", "flores/mya_Mymr", "flores/sin_Sinh"]
+"Indic-22" = ["in22/asm_Beng", "in22/ben_Beng", "in22/brx_Deva", "in22/doi_Deva", "in22/gom_Deva", "in22/guj_Gujr", "in22/hin_Deva", "in22/kan_Knda", "in22/kas_Arab", "in22/mai_Deva", "in22/mal_Mlym", "in22/mar_Deva", "in22/mni_Mtei", "in22/npi_Deva", "in22/ory_Orya", "in22/pan_Guru", "in22/san_Deva", "in22/sat_Olck", "in22/snd_Deva", "in22/tam_Taml", "in22/tel_Telu", "in22/urd_Arab"]
