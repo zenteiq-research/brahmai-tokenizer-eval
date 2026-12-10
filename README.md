@@ -19,8 +19,9 @@ corpora, reports every number with a confidence interval, and checks the tokeniz
 failures: deleted characters, unreachable vocabulary entries, odd number handling, special-token
 injection. Runs can be pinned and repeated, so a published number can be reproduced exactly.
 
-It was built to evaluate Dhīr, ZenteiQ's tokenizer (Dhir-131k), which is not yet released. Results
-for it will be added here with the release.
+It was built to evaluate Dhīr's tokenizer, Dhir-131k, released with
+[`zenteiq-ai/Dhir-2B`](https://huggingface.co/zenteiq-ai/Dhir-2B). Its results are in
+[`benchmark_results/dhir-report/`](benchmark_results/dhir-report/).
 
 *Developed under the BrahmAI project, supported by the IndiaAI Mission (see
 [Acknowledgements](#acknowledgements)).*
